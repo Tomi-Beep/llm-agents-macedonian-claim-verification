@@ -16,6 +16,14 @@ Coverage was 55.1%. Among complete cases, verdict accuracy increased from 75.6% 
 
 Completion varied sharply by reference verdict. Failures affected 47 of 52 insufficient-evidence claims, 12 of 52 supported claims, and 11 of 52 contradicted claims. The four-batch sample and the uneven coverage limit what these figures say about either full corpus.
 
+| Additional calls after the draft | Debate verdicts correct | Self-revision verdicts correct |
+| ---: | ---: | ---: |
+| 2 | 74/86 | 78/86 |
+| 4 | 79/86 | 80/86 |
+| 6 | 80/86 | 80/86 |
+
+One case selected a non-reference evidence ID after debate round one. At the other checkpoints in this table, both conditions selected reference evidence for all 86 scored claims.
+
 ## Timing and response failures
 
 | Measure | Time |
