@@ -1,0 +1,469 @@
+{
+  "sources": [
+    {
+      "id": "stats-census",
+      "title": "Државен завод за статистика — Попис 2021, прв сет на податоци",
+      "url": "https://www.stat.gov.mk/PrikaziSoopstenie.aspx?id=146&rbr=13929",
+      "published_at": "2022-03-30"
+    },
+    {
+      "id": "press-population",
+      "title": "Утрински Весник — Статистички портрет на 35 години независна Македонија",
+      "url": "https://utrinskivesnik.mk/statistichki-portret-na-35-godini-nezavisna-makedoni-a-pomoderna-i-pobogata-no-so-se-pomalku-zhiteli/"
+    },
+    {
+      "id": "fb-census",
+      "title": "Објава на Фејсбук за Пописот 2021, документирана од Вистиномер",
+      "url": "https://vistinomer.mk/objava-na-fejsbuk-manipulira-so-paushalni-podatoci-za-popisot/"
+    },
+    {
+      "id": "stats-census-ethnicity",
+      "title": "Државен завод за статистика — Попис 2021, население според етничка припадност",
+      "url": "https://www.stat.gov.mk/publikacii/2022/POPIS_DZS_web_MK.pdf#page=35"
+    },
+    {
+      "id": "stats-gdp-2025",
+      "title": "Државен завод за статистика — БДП во 2025, претходни податоци",
+      "url": "https://www.stat.mk/mk/stat/економија-и-финансии/bruto-domashen-proizvod/bruto-domashen-proizvod/bruto-domashen-proizvod-2025-godina-pretkhodni-podatofi/",
+      "published_at": "2026-10-30"
+    },
+    {
+      "id": "press-gdp",
+      "title": "Нова Македонија — БДП достигна 1.105 милијарди денари",
+      "url": "https://novamakedonija.com.mk/ekonomija/bdp-dostigna-1-105-milijardi-denari-investiciite-porasnale-za-96-procenti/"
+    },
+    {
+      "id": "fb-exchange",
+      "title": "Објава на Фејсбук за курсот на еврото, документирана од Вистиномер",
+      "url": "https://vistinomer.mk/ne-e-pokachen-kursot-na-evroto/"
+    },
+    {
+      "id": "nbrm-exchange",
+      "title": "Народна банка — курсна листа за 8 декември 2022",
+      "url": "https://www.nbrm.mk/KLServiceNOV/GetExchangeRate?StartDate=08.12.2022&EndDate=08.12.2022&format=json",
+      "published_at": "2022-12-08"
+    },
+    {
+      "id": "stats-vehicles",
+      "title": "Државен завод за статистика — Регионите во Република Северна Македонија, 2026",
+      "url": "https://www.stat.mk/media/2u5aosfp/regionite-vo-rm-2026-web.pdf#page=95"
+    },
+    {
+      "id": "fb-jsp",
+      "title": "Објава на Фејсбук за картичка на ЈСП, документирана од Вистиномер",
+      "url": "https://vistinomer.mk/izmama-jsp-ne-nudi-besplaten-prevoz-shest-meseci-za-120-denari/"
+    },
+    {
+      "id": "jsp-warning-vistinomer",
+      "title": "Вистиномер — предупредување на ЈСП за лажна Фејсбук-страница",
+      "url": "https://vistinomer.mk/izmama-jsp-ne-nudi-besplaten-prevoz-shest-meseci-za-120-denari/",
+      "published_at": "2025-08-22"
+    },
+    {
+      "id": "press-buses",
+      "title": "Слободен печат — Речиси цела автобуска флота во Македонија е зависна од дизел",
+      "url": "https://www.slobodenpecat.mk/rechisi-cela-avtobuska-flota-vo-makedonija-e-zavisna-od-dizel-samo-15-avtobusi-se-elektrichni/"
+    },
+    {
+      "id": "eurostat-buses-public",
+      "title": "Eurostat — Buses and motor coaches by type of motor energy",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_eqs_busmot?lang=EN&geo=MK&time=2024"
+    },
+    {
+      "id": "fb-census-law",
+      "title": "Фејсбук-објава на Александар Пандов, документирана од Вистиномер",
+      "url": "https://vistinomer.mk/kontraspin-pandov-udri-so-kloci-po-popisot/"
+    },
+    {
+      "id": "census-law",
+      "title": "Закон за Попис 2021 — Службен весник бр. 19/2021",
+      "url": "https://www.stat.gov.mk/Dokumenti/ZakonZaPopis_mk.pdf#page=8",
+      "published_at": "2021-01-25"
+    },
+    {
+      "id": "press-tourism",
+      "title": "МКД.МК — Статистички портрет на 35 години независна Македонија",
+      "url": "https://mkd.mk/makedonija/pomoderna-i-pobogata-no-so-se-pomalku-zhiteli-statistichki-portret-na-35-godini-nezavisna-makedonija/"
+    },
+    {
+      "id": "stats-tourism-2025",
+      "title": "Државен завод за статистика — Туризам, декември 2025",
+      "url": "https://www.stat.mk/mk/stat/транспорт-туризам-и-трговија/turizam/turizam/turizam-dekemvri-2025-godina/",
+      "published_at": "2026-02-11"
+    },
+    {
+      "id": "fb-ees",
+      "title": "Објава на Фејсбук за балканските превозници, документирана од Вистиномер",
+      "url": "https://vistinomer.mk/ne-e-tochno-deka-kosovo-i-albanija-se-izzemeni-od-novite-pravila-na-ees-sistemot-na-eu/"
+    },
+    {
+      "id": "eu-ees",
+      "title": "Европска Унија — Правила за системот за влез и излез (EES)",
+      "url": "https://travel-europe.europa.eu/ees/rtl/what-is-the-ees.html"
+    },
+    {
+      "id": "press-employment",
+      "title": "TIME.mk — Во октомври 2025 година во Македонија имало 614.334 вработени лица",
+      "url": "https://time.mk/c/974bc32309/mk/vo-oktomvri-2025-godina-vo-makedonija-imalo-614-334-vraboteni-lica.html"
+    },
+    {
+      "id": "stats-employment",
+      "title": "Државен завод за статистика — Вработени и нето плати, октомври 2025",
+      "url": "https://www.stat.mk/mk/stat/население-и-услови-за-живеење/pazar-na-trudot/вработени-и-нето-плати-состојба-октомври/вработени-и-нето-плати-состојба-октомври-2025-година/"
+    },
+    {
+      "id": "fb-digital-euro",
+      "title": "Објава на Фејсбук за дигиталното евро, документирана од Вистиномер",
+      "url": "https://vistinomer.mk/objava-shiri-dezinformacii-za-digitalnite-valuti-na-evropskata-centralna-banka/"
+    },
+    {
+      "id": "ecb-digital-euro",
+      "title": "Европска централна банка — Прашања и одговори за дигиталното евро",
+      "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "press-demography",
+      "title": "Земјоделие.мк — Природен прираст по региони",
+      "url": "https://zemjodelie.mk/2026/12/02/priroden-prirast-po-regioni-2025/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "stats-vital",
+      "title": "Државен завод за статистика — Статистички годишник 2026",
+      "url": "https://www.stat.mk/media/4rajhcwf/sg-sy2026-web.pdf#page=95"
+    },
+    {
+      "id": "fb-name",
+      "title": "Објава на Фејсбук за Преспанскиот договор, документирана од Вистиномер",
+      "url": "https://vistinomer.mk/imeto-severna-makedonija-dogovoreno-so-prespanskiot-dogovor-e-prifatlivo-za-grcija-i-go-koristi/"
+    },
+    {
+      "id": "prespa-un",
+      "title": "Обединети нации — Преспански договор, договор бр. 55707",
+      "url": "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/55707/Part/I-55707-0800000280544ac1.pdf#page=3"
+    },
+    {
+      "id": "press-nato",
+      "title": "Нова Македонија — Официјално станавме 30-та членка на НАТО",
+      "url": "https://novamakedonija.com.mk/makedonija/politika/официјално-станавме-30-та-членка-на-нато/",
+      "published_at": "2020-03-27"
+    },
+    {
+      "id": "nato-accession",
+      "title": "НАТО — Северна Македонија се приклучува како 30. членка",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2020/03/27/north-macedonia-joins-nato-as-30th-ally",
+      "published_at": "2020-03-27"
+    },
+    {
+      "id": "press-eu-cars",
+      "title": "Телма — Македонија со два автобуса на 1.000 жители",
+      "url": "https://telma.com.mk/%D0%B2%D0%B5%D1%81%D1%82%D0%B8/makedonija/makedonija-so-dva-avtobusa-na-1-000-zhiteli-nad-evropskiot-prosek-od-16-analiza-na-evrostat/"
+    },
+    {
+      "id": "eurostat-eu-cars",
+      "title": "Eurostat — Transport equipment statistics",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Transport_equipment_statistics"
+    },
+    {
+      "id": "reddit-census",
+      "title": "Reddit, r/mkd — Дискусија за првите резултати од Пописот 2021",
+      "url": "https://www.reddit.com/r/mkd/comments/ts32x1/",
+      "published_at": "2022-03-30"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "census-residence",
+      "title": "Резидентно население на Пописот 2021",
+      "text": "Пописот евидентирал 1.836.713 резиденти. Од нив, 58,44 % се изјасниле како Македонци и 24,30 % како Албанци.",
+      "location": "Главни поенти, вкупно резидентно население и етничка припадност",
+      "language": "mk",
+      "source_id": "stats-census"
+    },
+    {
+      "id": "census-admin-data",
+      "title": "Лица опфатени преку административни извори",
+      "text": "За 132.260 резиденти на Пописот 2021 податоците се преземени од административни извори. За таа група нема пописен податок за етничка припадност.",
+      "location": "Стр. 35, вкупно и ред за административни извори",
+      "language": "mk",
+      "source_id": "stats-census-ethnicity"
+    },
+    {
+      "id": "gdp-2025-capita",
+      "title": "БДП во 2025 година",
+      "text": "Претходните податоци за 2025 година покажуваат БДП по жител од 9.859 евра и реален годишен раст од 3,8 %.",
+      "location": "Главни поенти, соопштение од 30 октомври 2026",
+      "language": "mk",
+      "source_id": "stats-gdp-2025"
+    },
+    {
+      "id": "eur-mkd-20221208",
+      "title": "Курс на еврото на 8 декември 2022",
+      "text": "На 8 декември 2022 година средниот курс за едно евро изнесувал 61,6748 денари.",
+      "location": "GetExchangeRate, 08.12.2022, EUR, поле sreden",
+      "language": "mk",
+      "source_id": "nbrm-exchange"
+    },
+    {
+      "id": "cars-per-thousand",
+      "title": "Регистрирани патнички автомобили",
+      "text": "На 1.000 жители во Северна Македонија имало 318 регистрирани патнички автомобили во 2024, а 338 во 2025 година.",
+      "location": "Стр. 95, графикон за регистрирани патнички автомобили",
+      "language": "mk",
+      "source_id": "stats-vehicles"
+    },
+    {
+      "id": "jsp-card-aug-2025",
+      "title": "Картички за јавен превоз во Скопје",
+      "text": "Во август 2025 ЈСП Скопје соопштило дека нема поврзаност со страницата што ја рекламирала шестмесечната карта од 120 денари.",
+      "location": "Соопштение на ЈСП пренесено во проверката",
+      "language": "mk",
+      "source_id": "jsp-warning-vistinomer"
+    },
+    {
+      "id": "bus-fleet-fuel",
+      "title": "Автобуси по вид на погон",
+      "text": "Во 2024 година во Северна Македонија биле пријавени 3.690 автобуси и моторни автобуси. На електричен погон биле 15, а на дизел 3.609.",
+      "location": "road_eqs_busmot, geo=MK, time=2024, mot_nrg=TOTAL/ELC/DIE",
+      "language": "mk",
+      "source_id": "eurostat-buses-public"
+    },
+    {
+      "id": "census-registration-penalty",
+      "title": "Казни за одбивање да се дадат пописни податоци",
+      "text": "Член 51 од Законот за Попис 2021 предвидува глоба од 200 до 300 евра за одбивање да се дадат бараните податоци. Член 49 предвидува најмалку пет години затвор за учесник во пописот или службено лице што ги уништило, прикрило, оштетило или преправило внесените податоци.",
+      "location": "Членови 49 и 51, стр. 8 од PDF",
+      "language": "mk",
+      "source_id": "census-law"
+    },
+    {
+      "id": "tourism-year-nights",
+      "title": "Туристички ноќевања во 2025 година",
+      "text": "Вкупниот број ноќевања во Северна Македонија бил 3.297.732 во 2024 и 3.323.210 во 2025 година.",
+      "location": "Т-01, јануари–декември, вкупно ноќевања",
+      "language": "mk",
+      "source_id": "stats-tourism-2025"
+    },
+    {
+      "id": "ees-schengen-travel",
+      "title": "Краток престој во Шенген и EES",
+      "text": "EES се применува на патници од земји надвор од ЕУ за краток престој до 90 дена во 180 дена, и кога им треба виза и кога патуваат без виза. Ниту државјанството на Косово или Албанија ниту професијата превозник се наведени како општо изземање.",
+      "location": "Кои патници се регистрираат и наведени исклучоци; парафраза на македонски",
+      "language": "mk",
+      "source_id": "eu-ees"
+    },
+    {
+      "id": "employment-oct-2025",
+      "title": "Вработени во октомври 2025",
+      "text": "Во статистиката за вработени и нето плати за октомври 2025 се евидентирани 614.334 вработени: 330.240 мажи и 284.094 жени.",
+      "location": "Почетен пасус и вкупен ред, октомвриско соопштение",
+      "language": "mk",
+      "source_id": "stats-employment"
+    },
+    {
+      "id": "digital-euro-cash",
+      "title": "Улогата на готовината со дигиталното евро",
+      "text": "Дигиталното евро е предвидено да се користи покрај банкнотите и монетите. Готовината би останала законско средство за плаќање.",
+      "location": "Прашање 4, парафраза на македонски",
+      "language": "mk",
+      "source_id": "ecb-digital-euro"
+    },
+    {
+      "id": "births-deaths-2025",
+      "title": "Живородени и починати во 2025",
+      "text": "Во Северна Македонија во 2025 година имало 15.850 живородени деца и 20.287 починати лица.",
+      "location": "Т-03.02.15, ред за целата држава, стр. 95",
+      "language": "mk",
+      "source_id": "stats-vital"
+    },
+    {
+      "id": "greece-official-name",
+      "title": "Официјално име според Преспанскиот договор",
+      "text": "Со Преспанскиот договор, двете страни, вклучително и Грција, се согласиле официјалното име да биде „Република Северна Македонија“, а краткото „Северна Македонија“.",
+      "location": "Член 1, став 3(а); парафраза на македонски",
+      "language": "mk",
+      "source_id": "prespa-un"
+    },
+    {
+      "id": "nato-mk-accession",
+      "title": "Пристапување на Северна Македонија во НАТО",
+      "text": "Северна Македонија пристапила во НАТО на 27 март 2020 година и станала 30. членка на Алијансата.",
+      "location": "Соопштение за пристапување, наслов и прв пасус; парафраза на македонски",
+      "language": "mk",
+      "source_id": "nato-accession"
+    },
+    {
+      "id": "eu-car-rate-2024",
+      "title": "Патнички автомобили на 1.000 жители во ЕУ",
+      "text": "Во 2024 година во Европската Унија имало 578 патнички автомобили на 1.000 жители.",
+      "location": "Дел за стапка на моторизација на патничките автомобили, карта 1",
+      "language": "mk",
+      "source_id": "eurostat-eu-cars"
+    }
+  ],
+  "cases": [
+    {
+      "id": "pub-01",
+      "claim": "Според Пописот од 2021 година, Северна Македонија имала 1.836.713 резидентни жители.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "census-residence"
+      ],
+      "claim_source_id": "press-population"
+    },
+    {
+      "id": "pub-02",
+      "claim": "На Пописот од 2021 година, меѓу 63 и 64 проценти од резидентите биле евидентирани како Македонци.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "census-residence"
+      ],
+      "claim_source_id": "fb-census"
+    },
+    {
+      "id": "pub-03",
+      "claim": "Околу 70 проценти од лицата попишани преку административни извори во 2021 година биле Македонци.",
+      "verdict": "недоволно докази",
+      "evidence_ids": [
+        "census-admin-data"
+      ],
+      "claim_source_id": "fb-census"
+    },
+    {
+      "id": "pub-04",
+      "claim": "Во 2025 година БДП по жител во Северна Македонија изнесувал 9.859 евра според претходните податоци.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "gdp-2025-capita"
+      ],
+      "claim_source_id": "press-gdp"
+    },
+    {
+      "id": "pub-05",
+      "claim": "На 8 декември 2022 година едно евро вредело 62,06 денари по средниот курс.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "eur-mkd-20221208"
+      ],
+      "claim_source_id": "fb-exchange"
+    },
+    {
+      "id": "pub-06",
+      "claim": "Во 2025 година во Северна Македонија имало 338 регистрирани патнички автомобили на 1.000 жители.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "cars-per-thousand"
+      ],
+      "claim_source_id": "press-population"
+    },
+    {
+      "id": "pub-07",
+      "claim": "Во август 2025 година ЈСП Скопје нудело картичка за шест месеци неограничен превоз за 120 денари.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "jsp-card-aug-2025"
+      ],
+      "claim_source_id": "fb-jsp"
+    },
+    {
+      "id": "pub-08",
+      "claim": "Во 2024 година само 15 од регистрираните автобуси во Северна Македонија биле електрични.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "bus-fleet-fuel"
+      ],
+      "claim_source_id": "press-buses"
+    },
+    {
+      "id": "pub-09",
+      "claim": "За одбивање да се дадат податоци за Пописот 2021 била предвидена казна од пет години затвор.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "census-registration-penalty"
+      ],
+      "claim_source_id": "fb-census-law"
+    },
+    {
+      "id": "pub-10",
+      "claim": "Во 2025 година во Северна Македонија имало 3.323.210 туристички ноќевања.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "tourism-year-nights"
+      ],
+      "claim_source_id": "press-tourism"
+    },
+    {
+      "id": "pub-11",
+      "claim": "Превозниците од Косово и Албанија се изземени од шенгенското ограничување за краток престој што се применува преку EES.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "ees-schengen-travel"
+      ],
+      "claim_source_id": "fb-ees"
+    },
+    {
+      "id": "pub-12",
+      "claim": "Во октомвриската статистика за вработени и плати во 2025 биле евидентирани 614.334 вработени во Северна Македонија.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "employment-oct-2025"
+      ],
+      "claim_source_id": "press-employment"
+    },
+    {
+      "id": "pub-13",
+      "claim": "Планот за дигиталното евро предвидува постепено укинување на готовината.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "digital-euro-cash"
+      ],
+      "claim_source_id": "fb-digital-euro"
+    },
+    {
+      "id": "pub-14",
+      "claim": "Во 2025 година во Северна Македонија имало повеќе починати лица отколку живородени деца.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "births-deaths-2025"
+      ],
+      "claim_source_id": "press-demography"
+    },
+    {
+      "id": "pub-15",
+      "claim": "Грција не го прифатила името Северна Македонија.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "greece-official-name"
+      ],
+      "claim_source_id": "fb-name"
+    },
+    {
+      "id": "pub-16",
+      "claim": "На 27 март 2020 година Северна Македонија станала 30. членка на НАТО.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "nato-mk-accession"
+      ],
+      "claim_source_id": "press-nato"
+    },
+    {
+      "id": "pub-17",
+      "claim": "Во 2024 година во ЕУ имало 578 патнички автомобили на 1.000 жители.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "eu-car-rate-2024"
+      ],
+      "claim_source_id": "press-eu-cars"
+    },
+    {
+      "id": "pub-18",
+      "claim": "На Пописот од 2021 година, 24,3 проценти од резидентите се изјасниле како Албанци.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "census-residence"
+      ],
+      "claim_source_id": "reddit-census"
+    }
+  ]
+}

@@ -1,113 +1,155 @@
-from time import perf_counter
+import json
 
 from ollama import chat
 
 model = "qwen3:4b-instruct-2507-q4_K_M"
 
-def ask_model(prompt, token_limit, keep_alive):
-    response = chat(
-        model=model,
-        messages=[{"role": "user", "content": prompt}],
-        options={"temperature": 0, "num_predict": token_limit},
-        keep_alive=keep_alive,
-    )
-    return response.message.content
+verdicts = ("поткрепено", "противречи на доказите", "недоволно докази")
+answer_fields = {
+    "evidence_id": {"type": "string"},
+    "verdict": {"type": "string", "enum": list(verdicts)},
+    "explanation": {"type": "string"},
+}
+feedback_fields = {"feedback": {"type": "string"}}
 
-def verify_claim(claim, records, catalogue):
-    started = perf_counter()
 
-    choice_prompt = f"""Кој е најрелевантниот запис за проверка на ова тврдење?
-    Тврдење: {claim}
+class ModelResponseError(RuntimeError):
+    pass
 
-    Достапни записи:
+
+# Every investigator answer uses these same three fields.
+answer_instructions = """
+Избери еден запис од каталогот и провери го тврдењето според неговиот текст.
+Пресудата мора да биде: поткрепено, противречи на доказите, или недоволно докази.
+Ако записот не е доволен за проверка, пресудата е недоволно докази.
+Објасни ја пресудата во една реченица на македонски и наведи го ID на записот.
+
+Врати JSON во оваа форма:
+{
+    "evidence_id": "ID на избраниот запис",
+    "verdict": "една од трите пресуди",
+    "explanation": "објаснување"
+}
+"""
+
+
+def ask_model(prompt, fields, stage):
+    schema = {
+        "type": "object",
+        "properties": fields,
+        "required": list(fields),
+        "additionalProperties": False,
+    }
+
+    for token_limit in (512, 1024):
+        response = chat(
+            model=model,
+            messages=[{"role": "user", "content": prompt}],
+            format=schema,
+            options={"temperature": 0, "num_predict": token_limit, "num_ctx": 8192},
+            keep_alive="1m",
+        )
+        try:
+            answer = json.loads(response.message.content or "")
+        except json.JSONDecodeError:
+            answer = None
+
+        if response.done_reason != "length" and isinstance(answer, dict):
+            has_required_text = all(
+                isinstance(answer.get(field), str) and answer[field].strip() for field in fields
+            )
+            if has_required_text and ("verdict" not in fields or answer["verdict"] in verdicts):
+                return answer
+
+        failure = (
+            f"{stage}: incomplete or invalid response "
+            f"(done_reason={response.done_reason}, tokens={response.eval_count}/{token_limit})"
+        )
+        print(failure, flush=True)
+        prompt += "\nОдговори кратко и заврши го JSON објектот."
+
+    raise ModelResponseError(failure)
+
+
+def verify_claim(claim, catalogue):
+    # One shared first answer: choose evidence AND give a verdict.
+    first_prompt = f"""
+Тврдење: {claim}
+
+Сите достапни записи со нивните целосни текстови:
 {catalogue}
 
-    Врати само едно ID од списокот.
-    """
+{answer_instructions}
+"""
+    draft = ask_model(first_prompt, answer_fields, "draft")
+    print("Прв одговор:", draft, flush=True)
 
-    source_id = ask_model(choice_prompt, 24, "1m")
-    print("Побаран запис:", source_id)
+    result = {"draft": draft}
 
-    evidence = records.get(source_id)
+    # Debate: three skeptic comments and three investigator revisions.
+    debate_history = "Истражувач:\n" + json.dumps(draft, ensure_ascii=False)
 
-    if evidence is None:
-        print("Непознат запис. Проверката запира.")
-        return {
-            "source_id": source_id,
-            "error": "unknown-source",
-            "model_calls": 1,
-            "total_seconds": round(perf_counter() - started, 2),
-        }
-    else:
-        print("Отворен доказ:", evidence)
+    for round_number in range(1, 4):
+        skeptic_prompt = f"""
+Ти си скептик кој го проверува најновиот одговор на истражувачот.
+Тврдење: {claim}
 
-        verdict_prompt = f"""Провери го тврдењето според приложениот запис.
-    Тврдење: {claim}
-    Доказ: [{source_id}] {evidence}
+Сите достапни записи со нивните целосни текстови:
+{catalogue}
 
-    На првиот ред напиши точно една од овие пресуди:
-    поткрепено
-    противречи на доказите
-    недоволно докази
+Досегашна расправа:
+{debate_history}
 
-    На вториот ред објасни во една реченица што покажува доказот за тврдењето.
-    Наведи го ID на доказот во таа реченица.
-    """
+Провери ги изборот на доказ, пресудата и објаснувањето.
+Ако друг запис е посоодветен, предложи го неговото ID и објасни зошто.
+Ако одговорот е точен, кажи зошто. Не измислувај грешка.
+Врати JSON со едно поле "feedback": кратка забелешка на македонски.
+"""
+        review = ask_model(skeptic_prompt, feedback_fields, f"skeptic_{round_number}")
+        print("Скептик, круг", round_number, ":", review["feedback"], flush=True)
+        debate_history += "\nСкептик:\n" + review["feedback"]
 
-        draft = ask_model(verdict_prompt, 160, "1m")
-        draft_seconds = round(perf_counter() - started, 2)
-        print(draft)
+        revision_prompt = f"""
+Ти си истражувачот. Провери го својот најнов одговор.
+Тврдење: {claim}
 
-        skeptic_prompt = f"""Ти си проверувач на одговорот на истражувачот.
+Сите достапни записи со нивните целосни текстови:
+{catalogue}
 
-    Тврдење: {claim}
-    Доказ: [{source_id}] {evidence}
-    Одговор на истражувачот:
-    {draft}
+Досегашна расправа:
+{debate_history}
 
-    Дозволени пресуди: поткрепено, противречи на доказите, недоволно докази.
-    Провери дали пресудата е дозволена и дали објаснувањето кажува што покажува доказот.
-    Во една или две реченици на македонски кажи што треба да се поправи. Ако сè е во ред, кажи зошто.
-    """
+Можеш да избереш друг запис и да ги смениш пресудата и објаснувањето.
+Прифати ја забелешката на скептикот само ако е оправдана со доказите.
+{answer_instructions}
+"""
+        answer = ask_model(revision_prompt, answer_fields, f"debate_{round_number}")
+        print("Дебата, круг", round_number, ":", answer, flush=True)
+        debate_history += "\nИстражувач:\n" + json.dumps(answer, ensure_ascii=False)
+        result[f"skeptic_{round_number}"] = review
+        result[f"debate_{round_number}"] = answer
 
-        review = ask_model(skeptic_prompt, 160, "1m")
+    # A separate path: restart from the draft, without the debate.
+    self_history = "Прв одговор:\n" + json.dumps(draft, ensure_ascii=False)
 
-        print("Забелешка од проверувачот:")
-        print(review)
+    for revision_number in range(1, 7):
+        self_prompt = f"""
+Ти си истражувачот. Повторно провери го својот најнов одговор.
+Тврдење: {claim}
 
-        revision_prompt = f"""Ти си истражувачот. Дај конечен одговор за тврдењето.
+Сите достапни записи со нивните целосни текстови:
+{catalogue}
 
-    Тврдење: {claim}
-    Доказ: [{source_id}] {evidence}
+Твои претходни одговори:
+{self_history}
 
-    Твој прв одговор:
-    {draft}
+Провери ги изборот на доказ, пресудата и објаснувањето.
+Можеш да избереш друг запис. Поправи ги грешките или задржи го точниот одговор.
+{answer_instructions}
+"""
+        answer = ask_model(self_prompt, answer_fields, f"self_revision_{revision_number}")
+        print("Самостојна ревизија", revision_number, ":", answer, flush=True)
+        self_history += "\nСледен одговор:\n" + json.dumps(answer, ensure_ascii=False)
+        result[f"self_revision_{revision_number}"] = answer
 
-    Забелешка од проверувачот:
-    {review}
-
-    На првиот ред напиши точно една од овие пресуди:
-    поткрепено
-    противречи на доказите
-    недоволно докази
-
-    На вториот ред објасни во една реченица што покажува доказот за тврдењето.
-    Наведи го ID на доказот во таа реченица.
-    Користи ја забелешката само ако се согласува со доказот и дозволените пресуди.
-    """
-
-        final_answer = ask_model(revision_prompt, 160, 0)
-
-        print("Конечен одговор:")
-        print(final_answer)
-
-        return {
-            "source_id": source_id,
-            "evidence": evidence,
-            "draft": draft,
-            "review": review,
-            "final": final_answer,
-            "model_calls": 4,
-            "draft_seconds": draft_seconds,
-            "total_seconds": round(perf_counter() - started, 2),
-        }
+    return result

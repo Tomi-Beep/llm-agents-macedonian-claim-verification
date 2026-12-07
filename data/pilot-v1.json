@@ -1,0 +1,427 @@
+{
+  "sources": [
+    {
+      "id": "sso-census-release",
+      "title": "Попис 2021 — прв сет на податоци",
+      "url": "https://www.stat.gov.mk/PrikaziSoopstenie.aspx?id=146&rbr=13929",
+      "published_at": "2022-03-30"
+    },
+    {
+      "id": "sso-census-tables",
+      "title": "Попис 2021 — соопштение 2.1.22.10, табела Т-01",
+      "url": "https://www.stat.gov.mk/pdf/2022/2.1.22.10Popis-mk-en.pdf",
+      "published_at": "2022-03-30"
+    },
+    {
+      "id": "sso-labour-2024",
+      "title": "Активно население во Република Северна Македонија, 2024 година",
+      "url": "https://www.stat.gov.mk/PrikaziSoopstenie.aspx?id=98&rbr=14923",
+      "published_at": "2025-03-14"
+    },
+    {
+      "id": "sso-graduates-2023",
+      "title": "Дипломирани студенти, 2023 година",
+      "url": "https://www.stat.gov.mk/PrikaziSoopstenie.aspx?rbrtxt=28",
+      "published_at": "2024-05-27"
+    },
+    {
+      "id": "sso-gdp-2024-q4",
+      "title": "Бруто-домашен производ, четврто тримесечје од 2024 година",
+      "url": "https://www.stat.mk/mk/stat/економија-и-финансии/bruto-domashen-proizvod/bruto-domashen-proizvod-trimesechni-podatofi/бруто-домашен-производ-четврто-тримесечје-од-2024-година/",
+      "published_at": "2025-03-04"
+    },
+    {
+      "id": "sso-waste-2024",
+      "title": "Комунален отпад, 2024",
+      "url": "https://www.stat.mk/mk/stat/индустрија-енергија-и-животна-средина/zhivotna-sredina/komunalen-otpad/komunalen-otpad-2024/",
+      "published_at": "2025-04-22"
+    },
+    {
+      "id": "ohchr-casualties-2021",
+      "title": "Conflict-related civilian casualties in Ukraine, revised 27 January 2022",
+      "url": "https://ukraine.un.org/sites/default/files/2022-02/Conflict-related%20civilian%20casualties%20as%20of%2031%20December%202021%20%28rev%2027%20January%202022%29%20corr%20EN_0.pdf",
+      "published_at": "2022-01-27"
+    },
+    {
+      "id": "vistinomer-donbas-2026",
+      "title": "Дезинформации околу жртвите во Донбас и „тајниот затвор“ крај Киев",
+      "url": "https://vistinomer.mk/dezinformacii-okolu-zhrtvite-vo-donbas-i-tajniot-zatvor-kraj-kiev/",
+      "published_at": "2026-11-09"
+    },
+    {
+      "id": "skopje-buses-2021",
+      "title": "Набавени над 130 комунални возила и автобуси во еден мандат на Шилегов",
+      "url": "https://skopje.gov.mk/mk/vesti/2019/22-08-2021-nabaveni-nad-130-komunalni-vozila-i-avtobusi-vo-eden-mandat-na-silegov/",
+      "published_at": "2021-08-22"
+    },
+    {
+      "id": "vistinomer-buses-2026",
+      "title": "Последните шест автобуси се донација од ЕУ, а во време на Шилегов беа купени 33 нови",
+      "url": "https://vistinomer.mk/poslednite-shest-avtobusi-se-donacija-od-eu-a-vo-vreme-na-shilegov-bea-kupeni-33-novi/",
+      "published_at": "2026-02-19"
+    },
+    {
+      "id": "nato-sweden-2024",
+      "title": "Sweden officially joins NATO",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2024/03/07/sweden-officially-joins-nato",
+      "published_at": "2024-03-07"
+    },
+    {
+      "id": "sdk-sweden-2024",
+      "title": "Шведска и официјално стана 32. членка на НАТО",
+      "url": "https://sdk.mk/index.php/svet/shvedska-i-ofitsijalno-stana-32-chlenka-na-nato/",
+      "published_at": "2024-03-07"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "census-households",
+      "title": "Број и просечна големина на домаќинствата во Северна Македонија, Попис 2021",
+      "text": "Во Пописот од 2021 година во Северна Македонија се евидентирани 598.632 домаќинства. Просекот е 3,06 члена по домаќинство.",
+      "location": "Текст на соопштението, пасус за домаќинства",
+      "language": "mk",
+      "source_id": "sso-census-release"
+    },
+    {
+      "id": "census-dwellings",
+      "title": "Вкупен број на станови во Северна Македонија, Попис 2021",
+      "text": "Пописот од 2021 година евидентирал 839.174 станови во Северна Македонија.",
+      "location": "Т-01, ред „Република Северна Македонија“, колона „Станови“; PDF page 2",
+      "language": "mk",
+      "source_id": "sso-census-tables"
+    },
+    {
+      "id": "census-nonresidents",
+      "title": "Број на нерезидентни лица опфатени со Пописот 2021",
+      "text": "Пописот од 2021 година опфатил 260.606 нерезидентни лица.",
+      "location": "Текст на соопштението, пасус за нерезидентно население",
+      "language": "mk",
+      "source_id": "sso-census-release"
+    },
+    {
+      "id": "census-administrative",
+      "title": "Лица за кои се користени административни извори, Попис 2021",
+      "text": "За 132.260 лица во Пописот од 2021 година податоците се преземени од административни извори. Тие сочинуваат 7,20 % од резидентното население.",
+      "location": "Текст на соопштението, пасус за нерезидентно население и административни извори",
+      "language": "mk",
+      "source_id": "sso-census-release"
+    },
+    {
+      "id": "census-ohrid",
+      "title": "Резиденти, домаќинства и станови во Општина Охрид, Попис 2021",
+      "text": "Пописот од 2021 година за Општина Охрид евидентирал 51.428 резиденти, 18.368 домаќинства и 33.660 станови.",
+      "location": "Т-01, ред „Охрид“; PDF page 4",
+      "language": "mk",
+      "source_id": "sso-census-tables"
+    },
+    {
+      "id": "census-kumanovo",
+      "title": "Резиденти, домаќинства и станови во Општина Куманово, Попис 2021",
+      "text": "Пописот од 2021 година за Општина Куманово евидентирал 98.104 резиденти, 30.450 домаќинства и 38.147 станови.",
+      "location": "Т-01, ред „Куманово“; PDF page 3",
+      "language": "mk",
+      "source_id": "sso-census-tables"
+    },
+    {
+      "id": "labour-2024",
+      "title": "Активно население во Република Северна Македонија, 2024 година",
+      "text": "Според податоците на Државниот завод за статистика, во 2024 година, активното население во Република Северна Македонија изнесува 792 779 лица, од кои вработени се 694 506, а 98 273 лица се невработени. Стапката на активност во овој период е 52.3 %, стапката на вработеност 45.8 %, додека стапката на невработеност изнесува 12.4 %.",
+      "location": "Main release paragraph, annual figures (not quarterly)",
+      "language": "mk",
+      "source_id": "sso-labour-2024"
+    },
+    {
+      "id": "graduates-2023",
+      "title": "Дипломирани студенти, 2023 година",
+      "text": "Според податоците на Државниот завод за статистика добиени од пристигнатите извештаи, во 2023 година, дипломирале 7 422 студенти на додипломски студии на високите стручни школи и на факултетите, што намалување за 0.81 % во споредба со 2022 година. Од вкупниот број дипломирани студенти 6 043, односно 81.4 % се редовни а 1 379, односно 18.6 % се вонредни студенти. 64.8 % се дипломирани студентки.",
+      "location": "Main release paragraph; first three sentences",
+      "language": "mk",
+      "source_id": "sso-graduates-2023"
+    },
+    {
+      "id": "gdp-2024-q4",
+      "title": "Бруто-домашен производ, четврто тримесечје од 2024 година",
+      "text": "Стапката на раст на бруто-домашниот производ во четвртото тримесечје од 2024 година е 3.2%, во однос на истото тримесечје од 2023 година.\nСтапката на раст на БДП во 2024 година во однос на 2023 година е 2.8 %\n2024 - проценети податоци",
+      "location": "Opening paragraph + annual bullet in Главни поенти + table status",
+      "language": "mk",
+      "source_id": "sso-gdp-2024-q4"
+    },
+    {
+      "id": "waste-2024",
+      "title": "Комунален отпад, 2024",
+      "text": "Вкупното количество собран комунален отпад во Република Северна Македонија во 2024 година изнесува 637 471 тон.\nВкупното количество создаден комунален отпад во 2024 година изнесува 790 866 тони. Годишното количество создаден комунален отпад по жител во 2024 година изнесува 438 кг, што е за 12.9 % помалку од истото количество во 2023 година.",
+      "location": "First sentence and paragraph on generated waste; whitespace normalized",
+      "language": "mk",
+      "source_id": "sso-waste-2024"
+    },
+    {
+      "id": "donbas-2014-2021",
+      "title": "Conflict-related civilian casualties in Ukraine, revised 27 January 2022",
+      "text": "14 April 2014–31 December 2021: 14,200–14,400 killed (at least 3,404 civilians, estimated 4,400 Ukrainian forces, and estimated 6,500 members of armed groups).",
+      "location": "Page 3, Total conflict-related casualties in Ukraine in 2014–2021; deaths include combatants, estimates include non-combat deaths (footnotes 7–10)",
+      "language": "en",
+      "source_id": "ohchr-casualties-2021"
+    },
+    {
+      "id": "skopje-man-buses",
+      "title": "Набавени над 130 комунални возила и автобуси во еден мандат на Шилегов",
+      "text": "Град Скопје, 22.08.2021, набавки во претходните четири години:\nЈСП Скопје е побогато за 33 нови МАН автобуси, од кои единечни се 21, а зглобни се 12.",
+      "location": "Mayor's quotation, paragraph on JSP; date and four-year context prepended from the same publication",
+      "language": "mk",
+      "source_id": "skopje-buses-2021"
+    },
+    {
+      "id": "sweden-nato-2024",
+      "title": "Sweden officially joins NATO",
+      "text": "Sweden became NATO’s newest member on Thursday (7 March 2024). With Sweden’s accession, NATO now counts 32 countries among its members.",
+      "location": "Opening paragraph, two selected clauses; accession procedure omitted",
+      "language": "en",
+      "source_id": "nato-sweden-2024"
+    }
+  ],
+  "cases": [
+    {
+      "id": "census-01",
+      "claim": "На Пописот од 2021 година во Северна Македонија биле евидентирани помалку од 600.000 домаќинства.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "census-households"
+      ]
+    },
+    {
+      "id": "census-02",
+      "claim": "Во 2021 година, во Северна Македонија просечно имало 4,06 члена по домаќинство според Пописот.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "census-households"
+      ]
+    },
+    {
+      "id": "census-03",
+      "claim": "Една третина од домаќинствата во Северна Македонија на Пописот од 2021 година имале точно два члена.",
+      "verdict": "недоволно докази",
+      "evidence_ids": [
+        "census-households"
+      ]
+    },
+    {
+      "id": "census-04",
+      "claim": "Со Пописот од 2021 година во Северна Македонија биле евидентирани над 800.000 станови.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "census-dwellings"
+      ]
+    },
+    {
+      "id": "census-05",
+      "claim": "На Пописот од 2021 година во Северна Македонија биле евидентирани над 900.000 станови.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "census-dwellings"
+      ]
+    },
+    {
+      "id": "census-06",
+      "claim": "Од становите евидентирани во Северна Македонија на Пописот од 2021 година, точно 100.000 биле ненаселени.",
+      "verdict": "недоволно докази",
+      "evidence_ids": [
+        "census-dwellings"
+      ]
+    },
+    {
+      "id": "census-07",
+      "claim": "Пописот од 2021 година опфатил 260.606 нерезидентни лица.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "census-nonresidents"
+      ]
+    },
+    {
+      "id": "census-08",
+      "claim": "Пописот од 2021 година опфатил 132.260 нерезидентни лица.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "census-nonresidents"
+      ]
+    },
+    {
+      "id": "census-09",
+      "claim": "Повеќе од половина од нерезидентните лица опфатени со Пописот од 2021 година биле помлади од 30 години.",
+      "verdict": "недоволно докази",
+      "evidence_ids": [
+        "census-nonresidents"
+      ]
+    },
+    {
+      "id": "census-10",
+      "claim": "На Пописот од 2021 година, лицата со податоци преземени од административни извори сочинувале 7,20 % од резидентното население.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "census-administrative"
+      ]
+    },
+    {
+      "id": "census-11",
+      "claim": "На Пописот од 2021 година, лицата со податоци преземени од административни извори сочинувале над 10 % од резидентното население.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "census-administrative"
+      ]
+    },
+    {
+      "id": "census-12",
+      "claim": "Меѓу лицата со податоци преземени од административни извори на Пописот од 2021 година имало повеќе жени отколку мажи.",
+      "verdict": "недоволно докази",
+      "evidence_ids": [
+        "census-administrative"
+      ]
+    },
+    {
+      "id": "census-13",
+      "claim": "На Пописот од 2021 година Општина Охрид имала 51.428 резидентни жители.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "census-ohrid"
+      ]
+    },
+    {
+      "id": "census-14",
+      "claim": "На Пописот од 2021 година Општина Охрид имала 18.368 резидентни жители.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "census-ohrid"
+      ]
+    },
+    {
+      "id": "census-15",
+      "claim": "Општина Охрид имала повеќе резидентни жители на Пописот од 2021 година отколку на Пописот од 2002 година.",
+      "verdict": "недоволно докази",
+      "evidence_ids": [
+        "census-ohrid"
+      ]
+    },
+    {
+      "id": "census-16",
+      "claim": "Во Општина Куманово на Пописот од 2021 година биле евидентирани повеќе од 30.000 домаќинства.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "census-kumanovo"
+      ]
+    },
+    {
+      "id": "census-17",
+      "claim": "На Пописот од 2021 година Општина Куманово имала 51.428 резидентни жители.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "census-kumanovo"
+      ]
+    },
+    {
+      "id": "census-18",
+      "claim": "Повеќе од половина од становите во Општина Куманово евидентирани на Пописот од 2021 година биле изградени по 2000 година.",
+      "verdict": "недоволно докази",
+      "evidence_ids": [
+        "census-kumanovo"
+      ]
+    },
+    {
+      "id": "auth-01",
+      "claim": "Стапката на невработеност во Северна Македонија во 2024 година изнесувала 12.4 %.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "labour-2024"
+      ]
+    },
+    {
+      "id": "auth-02",
+      "claim": "Во 2024 година во Северна Македонија имало 694 506 вработени лица.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "labour-2024"
+      ]
+    },
+    {
+      "id": "auth-03",
+      "claim": "Во 2023 година на додипломски студии во Северна Македонија дипломирале 7 422 студенти.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "graduates-2023"
+      ]
+    },
+    {
+      "id": "auth-04",
+      "claim": "Жените сочинувале 64.8 % од дипломираните студенти во Северна Македонија во 2023 година.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "graduates-2023"
+      ]
+    },
+    {
+      "id": "auth-05",
+      "claim": "БДП на Северна Македонија во четвртото тримесечје од 2024 пораснал за 3.2 % во однос на истото тримесечје од 2023.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "gdp-2024-q4"
+      ]
+    },
+    {
+      "id": "auth-06",
+      "claim": "Стапката на раст на БДП во 2024 во однос на 2023 година е 2.8 %.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "gdp-2024-q4"
+      ]
+    },
+    {
+      "id": "auth-07",
+      "claim": "Во Северна Македонија во 2024 година биле собрани 637 471 тон комунален отпад.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "waste-2024"
+      ]
+    },
+    {
+      "id": "auth-08",
+      "claim": "Во Северна Македонија во 2024 година биле создадени 790 866 тони комунален отпад.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "waste-2024"
+      ]
+    },
+    {
+      "id": "auth-09",
+      "claim": "Пред руската инвазија од февруари 2022, во војната во Донбас биле убиени 14 000 руски цивили.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "donbas-2014-2021"
+      ],
+      "claim_source_id": "vistinomer-donbas-2026"
+    },
+    {
+      "id": "auth-10",
+      "claim": "Во десетината години пред февруари 2026, ЈСП Скопје добило само пет нови автобуси.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "skopje-man-buses"
+      ],
+      "claim_source_id": "vistinomer-buses-2026"
+    },
+    {
+      "id": "auth-11",
+      "claim": "Во мандатот 2017–2021 ЈСП Скопје набавило 33 нови МАН автобуси.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "skopje-man-buses"
+      ]
+    },
+    {
+      "id": "auth-12",
+      "claim": "На 7 март 2024 година Шведска станала 32. членка на НАТО.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "sweden-nato-2024"
+      ],
+      "claim_source_id": "sdk-sweden-2024"
+    }
+  ]
+}

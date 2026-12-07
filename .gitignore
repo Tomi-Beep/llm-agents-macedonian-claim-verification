@@ -3,4 +3,7 @@
 __pycache__/
 *.pyc
 ~$*.docx
-/results/latest-run.jsonl
+/results/pilot-results.json
+/archive/
+/slurm-*.log
+/ollama-*.log

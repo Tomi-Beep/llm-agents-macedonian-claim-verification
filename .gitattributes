@@ -1,0 +1,3 @@
+# Dataset reproduction verifies the original JSON bytes on every platform.
+/data/**/*.json text eol=lf
+/data/pilot-v1.json text eol=crlf

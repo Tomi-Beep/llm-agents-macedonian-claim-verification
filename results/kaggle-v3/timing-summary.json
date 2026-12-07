@@ -1,0 +1,96 @@
+{
+  "setup_seconds": 190.2,
+  "benchmark_wall_seconds": 2787.9,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "batches": {
+    "makstat-batch-001": {
+      "attempted_cases": 36,
+      "scored_cases": 16,
+      "response_failures": 20,
+      "case_seconds": 1172.3,
+      "mean_attempt_seconds": 32.56,
+      "scores": {
+        "draft": {
+          "evidence_correct": 16,
+          "verdict_correct": 13
+        },
+        "debate_3": {
+          "evidence_correct": 16,
+          "verdict_correct": 14
+        },
+        "self_revision_6": {
+          "evidence_correct": 16,
+          "verdict_correct": 14
+        }
+      }
+    },
+    "makstat-batch-002": {
+      "attempted_cases": 36,
+      "scored_cases": 23,
+      "response_failures": 13,
+      "case_seconds": 1336.5,
+      "mean_attempt_seconds": 37.12,
+      "scores": {
+        "draft": {
+          "evidence_correct": 23,
+          "verdict_correct": 18
+        },
+        "debate_3": {
+          "evidence_correct": 23,
+          "verdict_correct": 21
+        },
+        "self_revision_6": {
+          "evidence_correct": 23,
+          "verdict_correct": 21
+        }
+      }
+    },
+    "eurostat-batch-001": {
+      "attempted_cases": 42,
+      "scored_cases": 22,
+      "response_failures": 20,
+      "case_seconds": 1392.2,
+      "mean_attempt_seconds": 33.15,
+      "scores": {
+        "draft": {
+          "evidence_correct": 22,
+          "verdict_correct": 13
+        },
+        "debate_3": {
+          "evidence_correct": 22,
+          "verdict_correct": 21
+        },
+        "self_revision_6": {
+          "evidence_correct": 22,
+          "verdict_correct": 21
+        }
+      }
+    },
+    "eurostat-batch-002": {
+      "attempted_cases": 42,
+      "scored_cases": 25,
+      "response_failures": 17,
+      "case_seconds": 1450.3,
+      "mean_attempt_seconds": 34.53,
+      "scores": {
+        "draft": {
+          "evidence_correct": 25,
+          "verdict_correct": 21
+        },
+        "debate_3": {
+          "evidence_correct": 25,
+          "verdict_correct": 24
+        },
+        "self_revision_6": {
+          "evidence_correct": 25,
+          "verdict_correct": 24
+        }
+      }
+    }
+  }
+}

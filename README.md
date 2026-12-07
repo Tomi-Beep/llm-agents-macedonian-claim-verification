@@ -1,17 +1,24 @@
-# Verifying Macedonian claims with LLM agents
+# Macedonian claim verification
 
-The project researches if an AI agent's claims using macedonian context (in this demo app, 2021 macedonian census results) can be made better with an aditional AI agent reviewing its answers and having the original AI agent revise and propose a final answer.
+Does feedback from a skeptic improve evidence selection or verdict accuracy when verifying claims in Macedonian? This project compares three investigator–skeptic rounds against six investigator-only revisions using the same Ollama model and starting answer. [Research question, preliminary results and related work](results/research-update.md)
 
-I used the same Qwen3:4b-instruct model for the 2 agents. The investigator agent picks a census excerpt and writes a verdict with a short explanation. The skeptic agent checks that answer against the same excerpt, then the investigator revises it. After review and revision, **16 of 18** answers had both the right verdict and an explanation backed by the excerpt, up from **7 of 18** on the first pass.
+- [Model and prompts](claim_verification.py) define the shared first answer and the two revision paths.
+- [Benchmark runner](run-benchmark.py) gives the model the title and full passage of every evidence record in the input batch. It scores the selected evidence ID and verdict independently at each stage.
+- [Datasets](data/README.md) include the 30-case reviewed pilot, 18 published claims, and 9,690 claims generated from MAKSTAT and Eurostat tables. [Dataset reproduction](dataset-reproduction/README.md) describes how to rebuild the files from frozen sources.
+- [Results](results/research-update.md) link to the model outputs and timings available for review.
 
-[Project report in Macedonian](reports/Project%20report%20-%20MK.pdf) · [Project report in English](reports/Project%20report%20-%20EN.pdf) · [Scoring notes](results/census-scoring.md)
+## Run the benchmark
 
-## To run the demo
-With Python 3 installed and Ollama running, open a terminal in the project folder and run these commands. If your system uses `python3`, use that in place of `python`.
+With Ollama running, use these commands from the repository root.
+
 ```sh
-ollama pull qwen3:4b-instruct-2507-q4_K_M
 python -m pip install -r requirements.txt
-python examples/first-investigator.py
+ollama pull qwen3:4b-instruct-2507-q4_K_M
+python run-benchmark.py --limit 2
 ```
 
-The demo checks one claim and prints the first answer, the skeptic’s feedback, and the revised answer. To run all 18 cases, use `python run-benchmark.py`. It writes to `results/latest-run.jsonl`. The [published results](results/census-results.jsonl) are kept separately.
+Omit `--limit` for the full 30-case pilot. Use `--dataset path/to/batch.json --output results/batch-results.json` to run another input. `--case-id` can be repeated to rerun specific cases while retaining the whole batch catalogue. Use the provided batches for MAKSTAT and Eurostat so the evidence fits the model context.
+
+Results are saved after each attempted case. Rows with a `failure` record a model response that could not be parsed or validated after a retry. The default output is `results/pilot-results.json`. Use a different output path for each run you want to keep.
+
+To run on Colab, open a [Colab notebook](colab/) and upload [the input bundle](colab/colab-inputs.zip) when prompted. The [Kaggle pilot notebook](kaggle/claim-verification-kaggle.ipynb) also runs the current benchmark. The [two-T4 throughput notebook](kaggle/two-t4-throughput.ipynb) preserves the code that produced the historical 156-claim results.

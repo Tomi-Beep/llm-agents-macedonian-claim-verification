@@ -1,0 +1,220 @@
+{
+  "sources": [
+    {
+      "id": "stats-census",
+      "title": "Државен завод за статистика — Попис 2021, прв сет на податоци",
+      "url": "https://www.stat.gov.mk/PrikaziSoopstenie.aspx?id=146&rbr=13929",
+      "published_at": "2022-03-30"
+    },
+    {
+      "id": "press-population",
+      "title": "Утрински Весник — Статистички портрет на 35 години независна Македонија",
+      "url": "https://utrinskivesnik.mk/statistichki-portret-na-35-godini-nezavisna-makedoni-a-pomoderna-i-pobogata-no-so-se-pomalku-zhiteli/"
+    },
+    {
+      "id": "fb-census",
+      "title": "Објава на Фејсбук за Пописот 2021, документирана од Вистиномер",
+      "url": "https://vistinomer.mk/objava-na-fejsbuk-manipulira-so-paushalni-podatoci-za-popisot/"
+    },
+    {
+      "id": "stats-census-ethnicity",
+      "title": "Државен завод за статистика — Попис 2021, население според етничка припадност",
+      "url": "https://www.stat.gov.mk/publikacii/2022/POPIS_DZS_web_MK.pdf#page=35"
+    },
+    {
+      "id": "stats-gdp-2025",
+      "title": "Државен завод за статистика — БДП во 2025, претходни податоци",
+      "url": "https://www.stat.mk/mk/stat/економија-и-финансии/bruto-domashen-proizvod/bruto-domashen-proizvod/bruto-domashen-proizvod-2025-godina-pretkhodni-podatofi/",
+      "published_at": "2026-10-30"
+    },
+    {
+      "id": "press-gdp",
+      "title": "Нова Македонија — БДП достигна 1.105 милијарди денари",
+      "url": "https://novamakedonija.com.mk/ekonomija/bdp-dostigna-1-105-milijardi-denari-investiciite-porasnale-za-96-procenti/"
+    },
+    {
+      "id": "fb-exchange",
+      "title": "Објава на Фејсбук за курсот на еврото, документирана од Вистиномер",
+      "url": "https://vistinomer.mk/ne-e-pokachen-kursot-na-evroto/"
+    },
+    {
+      "id": "nbrm-exchange",
+      "title": "Народна банка — курсна листа за 8 декември 2022",
+      "url": "https://www.nbrm.mk/KLServiceNOV/GetExchangeRate?StartDate=08.12.2022&EndDate=08.12.2022&format=json",
+      "published_at": "2022-12-08"
+    },
+    {
+      "id": "stats-vehicles",
+      "title": "Државен завод за статистика — Регионите во Република Северна Македонија, 2026",
+      "url": "https://www.stat.mk/media/2u5aosfp/regionite-vo-rm-2026-web.pdf#page=95"
+    },
+    {
+      "id": "fb-jsp",
+      "title": "Објава на Фејсбук за картичка на ЈСП, документирана од Вистиномер",
+      "url": "https://vistinomer.mk/izmama-jsp-ne-nudi-besplaten-prevoz-shest-meseci-za-120-denari/"
+    },
+    {
+      "id": "jsp-warning-vistinomer",
+      "title": "Вистиномер — предупредување на ЈСП за лажна Фејсбук-страница",
+      "url": "https://vistinomer.mk/izmama-jsp-ne-nudi-besplaten-prevoz-shest-meseci-za-120-denari/",
+      "published_at": "2025-08-22"
+    },
+    {
+      "id": "press-buses",
+      "title": "Слободен печат — Речиси цела автобуска флота во Македонија е зависна од дизел",
+      "url": "https://www.slobodenpecat.mk/rechisi-cela-avtobuska-flota-vo-makedonija-e-zavisna-od-dizel-samo-15-avtobusi-se-elektrichni/"
+    },
+    {
+      "id": "eurostat-buses-public",
+      "title": "Eurostat — Buses and motor coaches by type of motor energy",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_eqs_busmot?lang=EN&geo=MK&time=2024"
+    },
+    {
+      "id": "reddit-census",
+      "title": "Reddit, r/mkd — Дискусија за првите резултати од Пописот 2021",
+      "url": "https://www.reddit.com/r/mkd/comments/ts32x1/",
+      "published_at": "2022-03-30"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "census-residence",
+      "title": "Резидентно население на Пописот 2021",
+      "text": "Пописот евидентирал 1.836.713 резиденти. Од нив, 58,44 % се изјасниле како Македонци и 24,30 % како Албанци.",
+      "location": "Главни поенти, вкупно резидентно население и етничка припадност",
+      "language": "mk",
+      "source_id": "stats-census"
+    },
+    {
+      "id": "census-admin-data",
+      "title": "Лица опфатени преку административни извори",
+      "text": "За 132.260 резиденти на Пописот 2021 податоците се преземени од административни извори. За таа група нема пописен податок за етничка припадност.",
+      "location": "Стр. 35, вкупно и ред за административни извори",
+      "language": "mk",
+      "source_id": "stats-census-ethnicity"
+    },
+    {
+      "id": "gdp-2025-capita",
+      "title": "БДП во 2025 година",
+      "text": "Претходните податоци за 2025 година покажуваат БДП по жител од 9.859 евра и реален годишен раст од 3,8 %.",
+      "location": "Главни поенти, соопштение од 30 октомври 2026",
+      "language": "mk",
+      "source_id": "stats-gdp-2025"
+    },
+    {
+      "id": "eur-mkd-20221208",
+      "title": "Курс на еврото на 8 декември 2022",
+      "text": "На 8 декември 2022 година средниот курс за едно евро изнесувал 61,6748 денари.",
+      "location": "GetExchangeRate, 08.12.2022, EUR, поле sreden",
+      "language": "mk",
+      "source_id": "nbrm-exchange"
+    },
+    {
+      "id": "cars-per-thousand",
+      "title": "Регистрирани патнички автомобили",
+      "text": "На 1.000 жители во Северна Македонија имало 318 регистрирани патнички автомобили во 2024, а 338 во 2025 година.",
+      "location": "Стр. 95, графикон за регистрирани патнички автомобили",
+      "language": "mk",
+      "source_id": "stats-vehicles"
+    },
+    {
+      "id": "jsp-card-aug-2025",
+      "title": "Картички за јавен превоз во Скопје",
+      "text": "Во август 2025 ЈСП Скопје соопштило дека нема поврзаност со страницата што ја рекламирала шестмесечната карта од 120 денари.",
+      "location": "Соопштение на ЈСП пренесено во проверката",
+      "language": "mk",
+      "source_id": "jsp-warning-vistinomer"
+    },
+    {
+      "id": "bus-fleet-fuel",
+      "title": "Автобуси по вид на погон",
+      "text": "Во 2024 година во Северна Македонија биле пријавени 3.690 автобуси и моторни автобуси. На електричен погон биле 15, а на дизел 3.609.",
+      "location": "road_eqs_busmot, geo=MK, time=2024, mot_nrg=TOTAL/ELC/DIE",
+      "language": "mk",
+      "source_id": "eurostat-buses-public"
+    }
+  ],
+  "cases": [
+    {
+      "id": "pub-01",
+      "claim": "Според Пописот од 2021 година, Северна Македонија имала 1.836.713 резидентни жители.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "census-residence"
+      ],
+      "claim_source_id": "press-population"
+    },
+    {
+      "id": "pub-02",
+      "claim": "На Пописот од 2021 година, меѓу 63 и 64 проценти од резидентите биле евидентирани како Македонци.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "census-residence"
+      ],
+      "claim_source_id": "fb-census"
+    },
+    {
+      "id": "pub-03",
+      "claim": "Околу 70 проценти од лицата попишани преку административни извори во 2021 година биле Македонци.",
+      "verdict": "недоволно докази",
+      "evidence_ids": [
+        "census-admin-data"
+      ],
+      "claim_source_id": "fb-census"
+    },
+    {
+      "id": "pub-04",
+      "claim": "Во 2025 година БДП по жител во Северна Македонија изнесувал 9.859 евра според претходните податоци.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "gdp-2025-capita"
+      ],
+      "claim_source_id": "press-gdp"
+    },
+    {
+      "id": "pub-05",
+      "claim": "На 8 декември 2022 година едно евро вредело 62,06 денари по средниот курс.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "eur-mkd-20221208"
+      ],
+      "claim_source_id": "fb-exchange"
+    },
+    {
+      "id": "pub-06",
+      "claim": "Во 2025 година во Северна Македонија имало 338 регистрирани патнички автомобили на 1.000 жители.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "cars-per-thousand"
+      ],
+      "claim_source_id": "press-population"
+    },
+    {
+      "id": "pub-07",
+      "claim": "Во август 2025 година ЈСП Скопје нудело картичка за шест месеци неограничен превоз за 120 денари.",
+      "verdict": "противречи на доказите",
+      "evidence_ids": [
+        "jsp-card-aug-2025"
+      ],
+      "claim_source_id": "fb-jsp"
+    },
+    {
+      "id": "pub-08",
+      "claim": "Во 2024 година само 15 од регистрираните автобуси во Северна Македонија биле електрични.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "bus-fleet-fuel"
+      ],
+      "claim_source_id": "press-buses"
+    },
+    {
+      "id": "pub-18",
+      "claim": "На Пописот од 2021 година, 24,3 проценти од резидентите се изјасниле како Албанци.",
+      "verdict": "поткрепено",
+      "evidence_ids": [
+        "census-residence"
+      ],
+      "claim_source_id": "reddit-census"
+    }
+  ]
+}
