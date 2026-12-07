@@ -12,7 +12,9 @@ The notebook scored a claim only after the draft, all three debate rounds, and a
 | Eurostat | 84 | 47 | 37 | 34/47 | 45/47 | 45/47 | 47/47 |
 | **Combined** | **156** | **86** | **70** | **65/86** | **80/86** | **80/86** | **86/86** |
 
-Coverage was 55.1%. Among complete cases, verdict accuracy increased from 75.6% at the draft to 93.0% at both final stages. The two final stages tied on aggregate, which leaves open whether they got the same individual claims right. Across all attempted claims, 80 of 156 (51.3%) returned a complete run with a correct final verdict under each revision condition. The four-batch sample and the missing results limit what these figures say about either full corpus.
+Coverage was 55.1%. Among complete cases, verdict accuracy increased from 75.6% at the draft to 93.0% at both final stages. A case-by-case comparison showed that both conditions corrected the same 15 draft errors, preserved all 65 correct draft verdicts, and left the same six draft errors unresolved. Their final verdicts and evidence IDs were identical on all 86 scored cases. Across all attempted claims, 80 of 156 (51.3%) returned a complete run with a correct final verdict under each revision condition.
+
+Completion varied sharply by reference verdict. Failures affected 47 of 52 insufficient-evidence claims, 12 of 52 supported claims, and 11 of 52 contradicted claims. The four-batch sample and the uneven coverage limit what these figures say about either full corpus.
 
 ## Timing and response failures
 
@@ -24,8 +26,8 @@ Coverage was 55.1%. Among complete cases, verdict accuracy increased from 75.6% 
 | Mean time per completed claim on its worker | 52.8 s |
 | Mean time per failed claim on its worker | 11.6 s |
 
-The combined throughput was about 201 attempted claims per hour. A straight extrapolation to 9,690 claims gives about 48 GPU-session hours with two T4s, excluding setup and queueing. Failed attempts ended sooner than complete attempts, so that projection assumes a comparable failure rate and mix of cases.
+The combined throughput was about 201 attempted claims per hour. A straight extrapolation to 9,690 claims gives about 48 GPU-session hours with two T4s, excluding setup and queueing. Failed attempts ended sooner than complete attempts. If every claim took the observed average time for completed claims, the same back-of-the-envelope estimate would be about 71 hours with both workers continuously busy. Measure the revised runner before using either estimate to budget compute.
 
-The visible worker log previews contain 47 instances of `Unterminated string` and two instances of `Expecting ',' delimiter`. The previews are truncated. The benchmark limits each response to 256 generated tokens, so reaching that cap is a plausible explanation for incomplete JSON. The inspected logs establish parse errors and leave the termination reason unconfirmed. A focused rerun of failed cases that captures the response termination reason would test that explanation before scaling up.
+The four case files record 67 `Unterminated string` errors and three `Expecting ',' delimiter` errors. This run limited each response to 256 generated tokens, so hitting that limit is a plausible cause. The saved responses record the parser error, and the generation termination reason is unavailable for this run.
 
-The case files are saved with Kaggle output under `benchmark-results/ef85921207cb2a14/`. This report uses the [timing summary](kaggle-v3/timing-summary.json) and the worker log previews. [Kaggle logs](https://www.kaggle.com/code/tomibogoeski/two-t4-throughput/log)
+The repository contains the [four original case files and timing summary](kaggle-v3/). Each completed row includes the draft, skeptic feedback, both sequences of revisions, and the per-stage scores. Each failed row records the input case, parser error, and elapsed time. [Kaggle logs](https://www.kaggle.com/code/tomibogoeski/two-t4-throughput/log)

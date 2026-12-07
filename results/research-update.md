@@ -18,7 +18,7 @@ The two-T4 Kaggle run attempted 156 claims from the first two batches of each st
 | Eurostat | 47/84 | 34/47 | 45/47 | 45/47 |
 | **Combined** | **86/156** | **65/86 (75.6%)** | **80/86 (93.0%)** | **80/86 (93.0%)** |
 
-Both conditions improved on the draft on these complete cases and tied in aggregate. The selected evidence ID matched a reference ID for every scored claim at the draft and both final stages. Coverage was 55.1%, and this four-batch sample offers little evidence about whether the two approaches differ across the full corpora. The earlier two-case census trial is available as [raw pilot output](colab-pilot-two-cases.json). [Kaggle timing and failure details](kaggle-throughput-v3.md)
+Both conditions corrected the same 15 draft errors and preserved all 65 correct draft answers. Their final verdict and evidence ID matched on every scored claim. Coverage was 55.1%, and failures were concentrated in cases labeled insufficient evidence (47 of 52). That imbalance limits what these scores say about the full corpora. See the [Kaggle case outputs](kaggle-v3/), the [earlier two-case census output](colab-pilot-two-cases.json), and the [timing and failure analysis](kaggle-throughput-v3.md).
 
 The run took about 50 minutes. Its rate implies roughly 48 hours on two T4s for both full corpora under the same run conditions. Failed cases stopped early, so the estimate depends on the failure rate. The current code uses structured responses, gives each generation more room to finish, and records any case still failing after a retry. The table above comes from the earlier code. Full-corpus timing and performance with the revised code are open questions.
 
