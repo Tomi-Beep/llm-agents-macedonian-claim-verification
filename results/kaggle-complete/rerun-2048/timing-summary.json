@@ -1,0 +1,64 @@
+{
+  "setup_seconds": 193.6,
+  "benchmark_wall_seconds": 72.8,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "batches": {
+    "eurostat-batch-001": {
+      "attempted_cases": 1,
+      "scored_cases": 1,
+      "response_failures": 0,
+      "case_seconds": 72.3,
+      "mean_attempt_seconds": 72.26,
+      "scores": {
+        "draft": {
+          "evidence_correct": 1,
+          "verdict_correct": 0
+        },
+        "debate_3": {
+          "evidence_correct": 1,
+          "verdict_correct": 0
+        },
+        "self_revision_6": {
+          "evidence_correct": 1,
+          "verdict_correct": 0
+        }
+      }
+    },
+    "pilot-part-1": {
+      "attempted_cases": 1,
+      "scored_cases": 1,
+      "response_failures": 0,
+      "case_seconds": 43.5,
+      "mean_attempt_seconds": 43.45,
+      "scores": {
+        "draft": {
+          "evidence_correct": 1,
+          "verdict_correct": 1
+        },
+        "debate_3": {
+          "evidence_correct": 1,
+          "verdict_correct": 1
+        },
+        "self_revision_6": {
+          "evidence_correct": 1,
+          "verdict_correct": 1
+        }
+      }
+    }
+  },
+  "pilot": {
+    "attempted_cases": 1,
+    "scored_cases": 1,
+    "response_failures": 0
+  },
+  "previous_failures": {
+    "attempted_cases": 1,
+    "scored_cases": 1,
+    "response_failures": 0
+  }
+}

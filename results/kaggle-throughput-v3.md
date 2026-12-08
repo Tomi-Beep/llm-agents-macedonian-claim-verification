@@ -1,5 +1,7 @@
 # Kaggle throughput run, version 3
 
+The [current benchmark report](research-update.md) includes a completed result for each of the 156 claims. This page documents the first run and its timing.
+
 Kaggle run `379384251` attempted 156 claims from two MAKSTAT batches and two Eurostat batches. Ollama ran `qwen3:4b-instruct-2507-q4_K_M` on two Tesla T4 GPUs. The model digest was `0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0`. [Saved Kaggle output](https://www.kaggle.com/code/tomibogoeski/two-t4-throughput/output)
 
 ## Accuracy and coverage

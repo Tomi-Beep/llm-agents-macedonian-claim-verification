@@ -8,21 +8,25 @@ The investigator selects an evidence passage and returns one of three verdicts: 
 
 The [data](../data/README.md) include a 30-case reviewed pilot, 18 claims drawn from public Macedonian coverage and discussions, and 9,690 Macedonian-language claims generated from published MAKSTAT and Eurostat figures. The statistical corpora give scale and reproducible labels. The published cases provide a separate check on naturally occurring claims. [Dataset construction and reproduction](../dataset-reproduction/README.md)
 
-## Preliminary results
+## Benchmark results
 
-The two-T4 Kaggle run attempted 156 claims from the first two batches of each statistical corpus. **86 completed all stages** and **70 failed response parsing or validation**. The table reports correct verdicts among the same completed cases in each row.
+All **156 statistical claims** from the first two batches of MAKSTAT and Eurostat and all **30 reviewed pilot claims** contribute one complete result each. The table reports exact verdict matches against the dataset labels.
 
-| Dataset | Complete / attempted | Draft | Three debate rounds | Six self-revisions |
+| Dataset | Claims scored | Draft | Three debate rounds | Six self-revisions |
 | --- | ---: | ---: | ---: | ---: |
-| MAKSTAT | 39/72 | 31/39 | 35/39 | 35/39 |
-| Eurostat | 47/84 | 34/47 | 45/47 | 45/47 |
-| **Combined** | **86/156** | **65/86 (75.6%)** | **80/86 (93.0%)** | **80/86 (93.0%)** |
+| MAKSTAT | 72 | 49/72 | 55/72 | 55/72 |
+| Eurostat | 84 | 58/84 | 76/84 | 73/84 |
+| **Statistical sample** | **156** | **107/156 (68.6%)** | **131/156 (84.0%)** | **128/156 (82.1%)** |
+| Reviewed pilot | 30 | 29/30 | 30/30 | 30/30 |
+| **All claims** | **186** | **136/186 (73.1%)** | **161/186 (86.6%)** | **158/186 (84.9%)** |
 
-Both conditions corrected the same 15 draft errors and preserved all 65 correct draft answers. Their final verdict and evidence ID matched on every scored claim. Coverage was 55.1%, and failures were concentrated in cases labeled insufficient evidence (47 of 52). That imbalance limits what these scores say about the full corpora. See the [Kaggle case outputs](kaggle-v3/), the [earlier two-case census output](colab-pilot-two-cases.json), and the [timing and failure analysis](kaggle-throughput-v3.md).
+Debate scored three more verdicts correctly than self-revision in the Eurostat sample. The two methods tied on MAKSTAT and the reviewed pilot. Evidence selection was correct on 184 of 186 drafts and on all 186 claims at both final stages. The four statistical batches make this a preliminary comparison.
 
-The run took about 50 minutes. Its rate implies roughly 48 hours on two T4s for both full corpora under the same run conditions. Failed cases stopped early, so the estimate depends on the failure rate. The table above comes from the earlier code. Full-corpus timing and performance with the revised code are open questions.
+The scores combine completed responses across three Kaggle runs with the same Qwen model and the original evidence catalogues. Each claim uses its first complete result. The first run supplied 86 results, the structured-response rerun supplied 98, and the 2,048-token retry test supplied the last two. The runs used different response settings. [Original outputs](kaggle-v3/) · [Structured-response rerun](kaggle-complete/rerun-1024/) · [Final two cases](kaggle-complete/rerun-2048/)
 
-The revised code uses structured responses, allows more output tokens, and records any case still failing after a retry. A local replay with the same model and original evidence batch completed all 13 calls for MAKSTAT case `ms-10-011-1`, which previously failed in Kaggle. Both revision paths corrected its initial verdict. This verifies the full path on one case. GPU throughput and coverage across the 156-case sample still need measuring with the revision. [Replay output](response-fix-smoke.json)
+Run `python results/kaggle-complete/score.py` from the project folder to regenerate the scores from the original JSON files. It matches case IDs to the original datasets, recomputes evidence and verdict matches, and verifies every recorded stage. The generated JSON includes all ten scored stages and the source run for each claim. [Scoring code](kaggle-complete/score.py) · [Complete scores](kaggle-complete/scores.json)
+
+The 100-claim rerun took 58 minutes and 24 seconds on two T4 GPUs, including setup. The full 9,690-claim benchmark and its runtime remain to be measured. [Rerun timings](kaggle-complete/rerun-1024/timing-summary.json)
 
 ## Related work
 

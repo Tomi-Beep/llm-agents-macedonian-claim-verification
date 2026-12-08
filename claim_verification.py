@@ -41,7 +41,7 @@ def ask_model(prompt, fields, stage):
         "additionalProperties": False,
     }
 
-    for token_limit in (512, 1024):
+    for token_limit in (512, 2048):
         response = chat(
             model=model,
             messages=[{"role": "user", "content": prompt}],

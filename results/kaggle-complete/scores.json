@@ -1,0 +1,417 @@
+{
+  "groups": {
+    "MAKSTAT": {
+      "cases": 72,
+      "scores": {
+        "draft": {
+          "evidence_correct": 72,
+          "verdict_correct": 49
+        },
+        "debate_1": {
+          "evidence_correct": 72,
+          "verdict_correct": 53
+        },
+        "debate_2": {
+          "evidence_correct": 72,
+          "verdict_correct": 54
+        },
+        "debate_3": {
+          "evidence_correct": 72,
+          "verdict_correct": 55
+        },
+        "self_revision_1": {
+          "evidence_correct": 72,
+          "verdict_correct": 54
+        },
+        "self_revision_2": {
+          "evidence_correct": 72,
+          "verdict_correct": 54
+        },
+        "self_revision_3": {
+          "evidence_correct": 72,
+          "verdict_correct": 55
+        },
+        "self_revision_4": {
+          "evidence_correct": 72,
+          "verdict_correct": 55
+        },
+        "self_revision_5": {
+          "evidence_correct": 72,
+          "verdict_correct": 55
+        },
+        "self_revision_6": {
+          "evidence_correct": 72,
+          "verdict_correct": 55
+        }
+      }
+    },
+    "Eurostat": {
+      "cases": 84,
+      "scores": {
+        "draft": {
+          "evidence_correct": 83,
+          "verdict_correct": 58
+        },
+        "debate_1": {
+          "evidence_correct": 83,
+          "verdict_correct": 69
+        },
+        "debate_2": {
+          "evidence_correct": 84,
+          "verdict_correct": 75
+        },
+        "debate_3": {
+          "evidence_correct": 84,
+          "verdict_correct": 76
+        },
+        "self_revision_1": {
+          "evidence_correct": 84,
+          "verdict_correct": 68
+        },
+        "self_revision_2": {
+          "evidence_correct": 84,
+          "verdict_correct": 70
+        },
+        "self_revision_3": {
+          "evidence_correct": 84,
+          "verdict_correct": 71
+        },
+        "self_revision_4": {
+          "evidence_correct": 84,
+          "verdict_correct": 72
+        },
+        "self_revision_5": {
+          "evidence_correct": 84,
+          "verdict_correct": 72
+        },
+        "self_revision_6": {
+          "evidence_correct": 84,
+          "verdict_correct": 73
+        }
+      }
+    },
+    "Pilot": {
+      "cases": 30,
+      "scores": {
+        "draft": {
+          "evidence_correct": 29,
+          "verdict_correct": 29
+        },
+        "debate_1": {
+          "evidence_correct": 29,
+          "verdict_correct": 30
+        },
+        "debate_2": {
+          "evidence_correct": 30,
+          "verdict_correct": 30
+        },
+        "debate_3": {
+          "evidence_correct": 30,
+          "verdict_correct": 30
+        },
+        "self_revision_1": {
+          "evidence_correct": 29,
+          "verdict_correct": 30
+        },
+        "self_revision_2": {
+          "evidence_correct": 30,
+          "verdict_correct": 30
+        },
+        "self_revision_3": {
+          "evidence_correct": 30,
+          "verdict_correct": 30
+        },
+        "self_revision_4": {
+          "evidence_correct": 30,
+          "verdict_correct": 30
+        },
+        "self_revision_5": {
+          "evidence_correct": 30,
+          "verdict_correct": 30
+        },
+        "self_revision_6": {
+          "evidence_correct": 30,
+          "verdict_correct": 30
+        }
+      }
+    },
+    "Statistical sample": {
+      "cases": 156,
+      "scores": {
+        "draft": {
+          "evidence_correct": 155,
+          "verdict_correct": 107
+        },
+        "debate_1": {
+          "evidence_correct": 155,
+          "verdict_correct": 122
+        },
+        "debate_2": {
+          "evidence_correct": 156,
+          "verdict_correct": 129
+        },
+        "debate_3": {
+          "evidence_correct": 156,
+          "verdict_correct": 131
+        },
+        "self_revision_1": {
+          "evidence_correct": 156,
+          "verdict_correct": 122
+        },
+        "self_revision_2": {
+          "evidence_correct": 156,
+          "verdict_correct": 124
+        },
+        "self_revision_3": {
+          "evidence_correct": 156,
+          "verdict_correct": 126
+        },
+        "self_revision_4": {
+          "evidence_correct": 156,
+          "verdict_correct": 127
+        },
+        "self_revision_5": {
+          "evidence_correct": 156,
+          "verdict_correct": 127
+        },
+        "self_revision_6": {
+          "evidence_correct": 156,
+          "verdict_correct": 128
+        }
+      }
+    },
+    "All claims": {
+      "cases": 186,
+      "scores": {
+        "draft": {
+          "evidence_correct": 184,
+          "verdict_correct": 136
+        },
+        "debate_1": {
+          "evidence_correct": 184,
+          "verdict_correct": 152
+        },
+        "debate_2": {
+          "evidence_correct": 186,
+          "verdict_correct": 159
+        },
+        "debate_3": {
+          "evidence_correct": 186,
+          "verdict_correct": 161
+        },
+        "self_revision_1": {
+          "evidence_correct": 185,
+          "verdict_correct": 152
+        },
+        "self_revision_2": {
+          "evidence_correct": 186,
+          "verdict_correct": 154
+        },
+        "self_revision_3": {
+          "evidence_correct": 186,
+          "verdict_correct": 156
+        },
+        "self_revision_4": {
+          "evidence_correct": 186,
+          "verdict_correct": 157
+        },
+        "self_revision_5": {
+          "evidence_correct": 186,
+          "verdict_correct": 157
+        },
+        "self_revision_6": {
+          "evidence_correct": 186,
+          "verdict_correct": 158
+        }
+      }
+    }
+  },
+  "scored_run_by_case": {
+    "ms-01-013-2": "379384251",
+    "ms-15-012-1": "379384251",
+    "ms-08-009-1": "379384251",
+    "ms-10-011-3": "379384251",
+    "ms-09-083-3": "379384251",
+    "ms-01-013-3": "379384251",
+    "ms-05-113-2": "379384251",
+    "ms-08-009-2": "379384251",
+    "ms-09-083-2": "379384251",
+    "ms-19-137-3": "379384251",
+    "ms-20-032-2": "379384251",
+    "ms-14-022-3": "379384251",
+    "ms-14-022-1": "379384251",
+    "ms-15-012-3": "379384251",
+    "ms-05-113-3": "379384251",
+    "ms-01-013-1": "379384251",
+    "ms-10-011-1": "379612398",
+    "ms-17-007-1": "379612398",
+    "ms-15-012-2": "379612398",
+    "ms-17-007-2": "379612398",
+    "ms-14-022-2": "379612398",
+    "ms-08-009-3": "379612398",
+    "ms-20-032-1": "379612398",
+    "ms-04-095-2": "379612398",
+    "ms-19-131-3": "379612398",
+    "ms-04-095-3": "379612398",
+    "ms-19-131-1": "379612398",
+    "ms-19-137-1": "379612398",
+    "ms-10-011-2": "379612398",
+    "ms-05-113-1": "379612398",
+    "ms-19-131-2": "379612398",
+    "ms-19-137-2": "379612398",
+    "ms-20-032-3": "379612398",
+    "ms-17-007-3": "379612398",
+    "ms-09-083-1": "379612398",
+    "ms-04-095-1": "379612398",
+    "ms-10-033-2": "379384251",
+    "ms-02-051-1": "379384251",
+    "ms-13-079-2": "379384251",
+    "ms-01-014-2": "379384251",
+    "ms-05-010-3": "379384251",
+    "ms-04-110-3": "379384251",
+    "ms-18-055-3": "379384251",
+    "ms-14-003-1": "379384251",
+    "ms-04-110-2": "379384251",
+    "ms-14-003-2": "379384251",
+    "ms-20-037-1": "379384251",
+    "ms-02-051-3": "379384251",
+    "ms-01-014-1": "379384251",
+    "ms-13-079-3": "379384251",
+    "ms-10-033-3": "379384251",
+    "ms-17-010-2": "379384251",
+    "ms-18-055-2": "379384251",
+    "ms-05-010-1": "379384251",
+    "ms-18-055-1": "379384251",
+    "ms-09-003-1": "379384251",
+    "ms-15-130-1": "379384251",
+    "ms-02-051-2": "379384251",
+    "ms-20-037-2": "379384251",
+    "ms-20-037-3": "379612398",
+    "ms-15-130-2": "379612398",
+    "ms-17-010-1": "379612398",
+    "ms-15-130-3": "379612398",
+    "ms-14-003-3": "379612398",
+    "ms-01-014-3": "379612398",
+    "ms-13-079-1": "379612398",
+    "ms-09-003-2": "379612398",
+    "ms-10-033-1": "379612398",
+    "ms-04-110-1": "379612398",
+    "ms-09-003-3": "379612398",
+    "ms-05-010-2": "379612398",
+    "ms-17-010-3": "379612398",
+    "eu-edat-lfse-20-077-3": "379384251",
+    "eu-env-wasmun-016-2": "379384251",
+    "eu-nama-10-gdp-043-1": "379384251",
+    "eu-isoc-ci-ifp-iu-014-1": "379384251",
+    "eu-road-eqs-carhab-019-1": "379384251",
+    "eu-gov-10dd-edpt1-001-1": "379384251",
+    "eu-road-eqs-carhab-019-3": "379384251",
+    "eu-tour-occ-arnat-071-3": "379384251",
+    "eu-lfsa-urgan-033-2": "379384251",
+    "eu-lfsa-urgan-033-3": "379384251",
+    "eu-tour-occ-arnat-087-1": "379384251",
+    "eu-nrg-ind-ren-007-2": "379384251",
+    "eu-tour-occ-arnat-087-2": "379384251",
+    "eu-gov-10dd-edpt1-001-2": "379384251",
+    "eu-nama-10-gdp-043-2": "379384251",
+    "eu-demo-pjanind-006-1": "379384251",
+    "eu-nrg-ind-ren-007-1": "379384251",
+    "eu-nama-10-gdp-044-2": "379384251",
+    "eu-nama-10-gdp-044-3": "379384251",
+    "eu-prc-hicp-aind-058-3": "379384251",
+    "eu-env-wasmun-016-3": "379384251",
+    "eu-tour-occ-arnat-071-1": "379384251",
+    "eu-edat-lfse-20-077-1": "379612398",
+    "eu-edat-lfse-20-077-2": "379612398",
+    "eu-prc-hicp-aind-058-1": "379612398",
+    "eu-demo-pjanind-006-2": "379612398",
+    "eu-tour-occ-arnat-071-2": "379612398",
+    "eu-tour-occ-arnat-087-3": "379612398",
+    "eu-nama-10-gdp-044-1": "379612398",
+    "eu-prc-hicp-aind-058-2": "379612398",
+    "eu-nrg-ind-ren-038-2": "379612398",
+    "eu-nama-10-gdp-043-3": "379612398",
+    "eu-demo-pjanind-006-3": "379612398",
+    "eu-isoc-ci-ifp-iu-014-2": "379612398",
+    "eu-nrg-ind-ren-038-1": "379612398",
+    "eu-nrg-ind-ren-007-3": "379612398",
+    "eu-env-wasmun-016-1": "379612398",
+    "eu-isoc-ci-ifp-iu-014-3": "379612398",
+    "eu-road-eqs-carhab-019-2": "379612398",
+    "eu-nrg-ind-ren-038-3": "379612398",
+    "eu-lfsa-urgan-033-1": "379612398",
+    "eu-gov-10dd-edpt1-001-3": "379628095",
+    "eu-road-eqs-carhab-008-2": "379384251",
+    "eu-lfsa-ergan-117-1": "379384251",
+    "eu-isoc-ci-ifp-iu-001-2": "379384251",
+    "eu-edat-lfse-20-083-3": "379384251",
+    "eu-env-wasmun-004-3": "379384251",
+    "eu-demo-mlexpec-071-2": "379384251",
+    "eu-lfsa-ergan-117-2": "379384251",
+    "eu-isoc-ci-ifp-iu-001-3": "379384251",
+    "eu-demo-mlexpec-071-1": "379384251",
+    "eu-road-eqs-carhab-008-1": "379384251",
+    "eu-tour-occ-arnat-107-2": "379384251",
+    "eu-nrg-ind-ren-114-3": "379384251",
+    "eu-tour-occ-arnat-107-3": "379384251",
+    "eu-prc-hicp-aind-008-3": "379384251",
+    "eu-nrg-ind-ren-008-1": "379384251",
+    "eu-nama-10-gdp-117-2": "379384251",
+    "eu-gov-10dd-edpt1-021-1": "379384251",
+    "eu-nama-10-gdp-038-1": "379384251",
+    "eu-env-wasmun-004-1": "379384251",
+    "eu-nrg-ind-ren-008-3": "379384251",
+    "eu-nrg-ind-ren-114-1": "379384251",
+    "eu-gov-10dd-edpt1-021-3": "379384251",
+    "eu-prc-hicp-aind-045-3": "379384251",
+    "eu-nama-10-gdp-117-1": "379384251",
+    "eu-env-wasmun-004-2": "379384251",
+    "eu-nama-10-gdp-117-3": "379612398",
+    "eu-edat-lfse-20-083-2": "379612398",
+    "eu-nrg-ind-ren-114-2": "379612398",
+    "eu-prc-hicp-aind-045-1": "379612398",
+    "eu-prc-hicp-aind-008-1": "379612398",
+    "eu-tour-occ-arnat-107-1": "379612398",
+    "eu-nama-10-gdp-038-3": "379612398",
+    "eu-prc-hicp-aind-008-2": "379612398",
+    "eu-lfsa-ergan-117-3": "379612398",
+    "eu-isoc-ci-ifp-iu-001-1": "379612398",
+    "eu-gov-10dd-edpt1-021-2": "379612398",
+    "eu-demo-mlexpec-071-3": "379612398",
+    "eu-edat-lfse-20-083-1": "379612398",
+    "eu-nama-10-gdp-038-2": "379612398",
+    "eu-road-eqs-carhab-008-3": "379612398",
+    "eu-nrg-ind-ren-008-2": "379612398",
+    "eu-prc-hicp-aind-045-2": "379612398",
+    "census-01": "379612398",
+    "census-02": "379612398",
+    "census-03": "379612398",
+    "census-05": "379612398",
+    "census-06": "379612398",
+    "census-07": "379612398",
+    "census-08": "379612398",
+    "census-09": "379612398",
+    "census-10": "379612398",
+    "census-11": "379612398",
+    "census-12": "379612398",
+    "census-13": "379612398",
+    "census-14": "379612398",
+    "census-15": "379612398",
+    "census-04": "379628095",
+    "census-16": "379612398",
+    "census-17": "379612398",
+    "census-18": "379612398",
+    "auth-01": "379612398",
+    "auth-02": "379612398",
+    "auth-03": "379612398",
+    "auth-04": "379612398",
+    "auth-05": "379612398",
+    "auth-06": "379612398",
+    "auth-07": "379612398",
+    "auth-08": "379612398",
+    "auth-09": "379612398",
+    "auth-10": "379612398",
+    "auth-11": "379612398",
+    "auth-12": "379612398"
+  }
+}
