@@ -20,7 +20,9 @@ The two-T4 Kaggle run attempted 156 claims from the first two batches of each st
 
 Both conditions corrected the same 15 draft errors and preserved all 65 correct draft answers. Their final verdict and evidence ID matched on every scored claim. Coverage was 55.1%, and failures were concentrated in cases labeled insufficient evidence (47 of 52). That imbalance limits what these scores say about the full corpora. See the [Kaggle case outputs](kaggle-v3/), the [earlier two-case census output](colab-pilot-two-cases.json), and the [timing and failure analysis](kaggle-throughput-v3.md).
 
-The run took about 50 minutes. Its rate implies roughly 48 hours on two T4s for both full corpora under the same run conditions. Failed cases stopped early, so the estimate depends on the failure rate. The current code uses structured responses, gives each generation more room to finish, and records any case still failing after a retry. The table above comes from the earlier code. Full-corpus timing and performance with the revised code are open questions.
+The run took about 50 minutes. Its rate implies roughly 48 hours on two T4s for both full corpora under the same run conditions. Failed cases stopped early, so the estimate depends on the failure rate. The table above comes from the earlier code. Full-corpus timing and performance with the revised code are open questions.
+
+The revised code uses structured responses, allows more output tokens, and records any case still failing after a retry. A local replay with the same model and original evidence batch completed all 13 calls for MAKSTAT case `ms-10-011-1`, which previously failed in Kaggle. Both revision paths corrected its initial verdict. This verifies the full path on one case. GPU throughput and coverage across the 156-case sample still need measuring with the revision. [Replay output](response-fix-smoke.json)
 
 ## Related work
 
