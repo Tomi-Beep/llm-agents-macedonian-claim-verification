@@ -6,7 +6,7 @@ When an LLM verifies a Macedonian claim against a fixed catalogue of evidence, d
 
 The investigator selects an evidence passage and returns one of three verdicts: supported, contradicted, or insufficient evidence. Both conditions start from an identical draft. Debate runs three rounds of skeptic feedback followed by an investigator revision. Self-revision runs six investigator turns from the draft. Every investigator turn can change the evidence choice and verdict. The model sees the same catalogue in both conditions, and the reference evidence IDs and verdicts are used for scoring. Both conditions have six planned calls after the draft. Token use can differ.
 
-The [data](../data/README.md) include a 30-case reviewed pilot, 18 claims drawn from public Macedonian coverage and discussions, and 9,690 Macedonian-language claims generated from published MAKSTAT and Eurostat figures. The statistical corpora give scale and reproducible labels. The published cases provide a separate check on naturally occurring claims. [Dataset construction and reproduction](../dataset-reproduction/README.md)
+The benchmark includes 30 reviewed pilot claims and 9,690 Macedonian-language claims generated from published MAKSTAT and Eurostat figures. All 30 pilot claims are part of development. The additional set of 18 published Macedonian claims is outside the benchmark pending review. [Dataset construction and reproduction](../dataset-reproduction/README.md)
 
 ## Benchmark results
 
@@ -26,7 +26,13 @@ The scores combine completed responses across three Kaggle runs with the same Qw
 
 Run `python results/kaggle-complete/score.py` from the project folder to regenerate the scores from the original JSON files. It matches case IDs to the original datasets, recomputes evidence and verdict matches, and verifies every recorded stage. The generated JSON includes all ten scored stages and the source run for each claim. [Scoring code](kaggle-complete/score.py) · [Complete scores](kaggle-complete/scores.json)
 
-The 100-claim rerun took 58 minutes and 24 seconds on two T4 GPUs, including setup. The full 9,690-claim benchmark and its runtime remain to be measured. [Rerun timings](kaggle-complete/rerun-1024/timing-summary.json)
+The 100-claim rerun took 58 minutes and 24 seconds on two T4 GPUs, including setup. [Rerun timings](kaggle-complete/rerun-1024/timing-summary.json)
+
+## Next steps
+
+1. Run the **480-claim development iteration** using the current configuration as the baseline. If prompts or model settings change, compare them on the same claims and evidence catalogues. Record verdict accuracy, evidence-selection accuracy, response failures, and runtime. [Development iteration archive](../data/evaluation-split/development-iteration.zip)
+2. Run the chosen configuration on the **1,020-claim development check** to see how it performs on fresh claims before freezing the setup. Together, the two phases cover 1,500 development claims. [Development check archive](../data/evaluation-split/development-check.zip)
+3. Run the final benchmark on the **8,220 held-out claims** after freezing the model, prompts, settings, and retry rules. [Split guide and test archive](../data/evaluation-split/README.md)
 
 ## Related work
 

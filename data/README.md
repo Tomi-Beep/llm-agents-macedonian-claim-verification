@@ -9,6 +9,8 @@ All benchmark inputs use `sources`, `evidence` and `cases`. A published case’s
 | MAKSTAT | 5,430 | [Full set](makstat/makstat-v1.json) · [Starter](makstat/starter.json) · [Batches](makstat/batches.zip) · [Method](makstat/README.md) |
 | Eurostat | 4,260 | [Full set](eurostat/eurostat-v1.json) · [Starter](eurostat/starter.json) · [Batches](eurostat/batches.zip) |
 
+The [benchmark splits](evaluation-split/README.md) assign the reviewed pilot and statistical claims to 1,500 development cases and 8,220 held-out cases. The published Macedonian set is outside these splits pending review.
+
 ## Published Macedonian claims
 
 The set has 10 supported claims, 7 contradicted claims and 1 with insufficient evidence. Statements are short Macedonian paraphrases of news coverage, a Reddit discussion and Facebook posts documented by Vistinomer. Topics include census figures, transport, GDP, tourism, employment and currency. The exchange-rate case judges the official middle rate for the stated day. The employment case uses the October employee and net-wage release. The 70% census claim remains insufficient because the official table leaves the ethnic breakdown of people counted through administrative records unspecified. The evidence for the Skopje transit case is a public operator statement reproduced by Vistinomer.
