@@ -1,0 +1,590 @@
+{
+  "configuration": {
+    "phase": "held-out",
+    "method": "bm25",
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "k": 31,
+    "search_only": false,
+    "input_sha256": "c24396ad9b5f118fed95b78c071cb5bb1995145663609706431657a42c7387a7",
+    "code_sha256": "5cc61922db4475e14876b4f87d78a0d17a03bda66338fc60bd3d4187b1ddd34d",
+    "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+  },
+  "attempted": 8220,
+  "saved_answers": 82100,
+  "alternative_proofs": {
+    "eu-tour-occ-arnat-056-3": [
+      "eu-tour-occ-arnat-032"
+    ],
+    "ms-23-002-1": [
+      "ms-23-034"
+    ],
+    "ms-10-017-2": [
+      "ms-10-021",
+      "ms-10-033"
+    ],
+    "ms-02-014-2": [
+      "ms-02-057"
+    ],
+    "ms-02-026-3": [
+      "ms-02-059"
+    ],
+    "ms-02-050-1": [
+      "ms-02-054"
+    ],
+    "ms-02-058-2": [
+      "ms-02-037"
+    ]
+  },
+  "primary": {
+    "draft": {
+      "verdict_match": 7036,
+      "original_evidence": 5230,
+      "audited_evidence": 5236,
+      "original": 6873,
+      "audited": 6879,
+      "exact": 6411,
+      "available": 8148
+    },
+    "debate_1": {
+      "verdict_match": 7514,
+      "original_evidence": 5288,
+      "audited_evidence": 5290,
+      "original": 7407,
+      "audited": 7409,
+      "exact": 7156,
+      "available": 8148
+    },
+    "debate_2": {
+      "verdict_match": 7548,
+      "original_evidence": 5274,
+      "audited_evidence": 5276,
+      "original": 7437,
+      "audited": 7439,
+      "exact": 7231,
+      "available": 8148
+    },
+    "debate_3": {
+      "verdict_match": 7550,
+      "original_evidence": 5268,
+      "audited_evidence": 5269,
+      "original": 7441,
+      "audited": 7442,
+      "exact": 7250,
+      "available": 8148
+    },
+    "self_revision_1": {
+      "verdict_match": 7252,
+      "original_evidence": 5281,
+      "audited_evidence": 5285,
+      "original": 7122,
+      "audited": 7126,
+      "exact": 6914,
+      "available": 8148
+    },
+    "self_revision_2": {
+      "verdict_match": 7283,
+      "original_evidence": 5290,
+      "audited_evidence": 5295,
+      "original": 7157,
+      "audited": 7162,
+      "exact": 6953,
+      "available": 8148
+    },
+    "self_revision_3": {
+      "verdict_match": 7307,
+      "original_evidence": 5296,
+      "audited_evidence": 5301,
+      "original": 7183,
+      "audited": 7188,
+      "exact": 6985,
+      "available": 8148
+    },
+    "self_revision_4": {
+      "verdict_match": 7304,
+      "original_evidence": 5297,
+      "audited_evidence": 5301,
+      "original": 7181,
+      "audited": 7185,
+      "exact": 6989,
+      "available": 8148
+    },
+    "self_revision_5": {
+      "verdict_match": 7308,
+      "original_evidence": 5297,
+      "audited_evidence": 5302,
+      "original": 7185,
+      "audited": 7190,
+      "exact": 6998,
+      "available": 8148
+    },
+    "self_revision_6": {
+      "verdict_match": 7312,
+      "original_evidence": 5297,
+      "audited_evidence": 5301,
+      "original": 7189,
+      "audited": 7193,
+      "exact": 7003,
+      "available": 8148
+    }
+  },
+  "answerable": {
+    "draft": {
+      "verdict_match": 5176,
+      "original_evidence": 5230,
+      "audited_evidence": 5236,
+      "original": 5013,
+      "audited": 5019,
+      "exact": 4551,
+      "available": 5490
+    },
+    "debate_1": {
+      "verdict_match": 5207,
+      "original_evidence": 5288,
+      "audited_evidence": 5290,
+      "original": 5100,
+      "audited": 5102,
+      "exact": 4849,
+      "available": 5490
+    },
+    "debate_2": {
+      "verdict_match": 5197,
+      "original_evidence": 5274,
+      "audited_evidence": 5276,
+      "original": 5086,
+      "audited": 5088,
+      "exact": 4880,
+      "available": 5490
+    },
+    "debate_3": {
+      "verdict_match": 5196,
+      "original_evidence": 5268,
+      "audited_evidence": 5269,
+      "original": 5087,
+      "audited": 5088,
+      "exact": 4896,
+      "available": 5490
+    },
+    "self_revision_1": {
+      "verdict_match": 5214,
+      "original_evidence": 5281,
+      "audited_evidence": 5285,
+      "original": 5084,
+      "audited": 5088,
+      "exact": 4876,
+      "available": 5490
+    },
+    "self_revision_2": {
+      "verdict_match": 5215,
+      "original_evidence": 5290,
+      "audited_evidence": 5295,
+      "original": 5089,
+      "audited": 5094,
+      "exact": 4885,
+      "available": 5490
+    },
+    "self_revision_3": {
+      "verdict_match": 5222,
+      "original_evidence": 5296,
+      "audited_evidence": 5301,
+      "original": 5098,
+      "audited": 5103,
+      "exact": 4900,
+      "available": 5490
+    },
+    "self_revision_4": {
+      "verdict_match": 5221,
+      "original_evidence": 5297,
+      "audited_evidence": 5301,
+      "original": 5098,
+      "audited": 5102,
+      "exact": 4906,
+      "available": 5490
+    },
+    "self_revision_5": {
+      "verdict_match": 5223,
+      "original_evidence": 5297,
+      "audited_evidence": 5302,
+      "original": 5100,
+      "audited": 5105,
+      "exact": 4913,
+      "available": 5490
+    },
+    "self_revision_6": {
+      "verdict_match": 5223,
+      "original_evidence": 5297,
+      "audited_evidence": 5301,
+      "original": 5100,
+      "audited": 5104,
+      "exact": 4914,
+      "available": 5490
+    }
+  },
+  "insufficient": {
+    "draft": {
+      "verdict_match": 1860,
+      "original_evidence": 0,
+      "audited_evidence": 0,
+      "original": 1860,
+      "audited": 1860,
+      "exact": 1860,
+      "available": 2658
+    },
+    "debate_1": {
+      "verdict_match": 2307,
+      "original_evidence": 0,
+      "audited_evidence": 0,
+      "original": 2307,
+      "audited": 2307,
+      "exact": 2307,
+      "available": 2658
+    },
+    "debate_2": {
+      "verdict_match": 2351,
+      "original_evidence": 0,
+      "audited_evidence": 0,
+      "original": 2351,
+      "audited": 2351,
+      "exact": 2351,
+      "available": 2658
+    },
+    "debate_3": {
+      "verdict_match": 2354,
+      "original_evidence": 0,
+      "audited_evidence": 0,
+      "original": 2354,
+      "audited": 2354,
+      "exact": 2354,
+      "available": 2658
+    },
+    "self_revision_1": {
+      "verdict_match": 2038,
+      "original_evidence": 0,
+      "audited_evidence": 0,
+      "original": 2038,
+      "audited": 2038,
+      "exact": 2038,
+      "available": 2658
+    },
+    "self_revision_2": {
+      "verdict_match": 2068,
+      "original_evidence": 0,
+      "audited_evidence": 0,
+      "original": 2068,
+      "audited": 2068,
+      "exact": 2068,
+      "available": 2658
+    },
+    "self_revision_3": {
+      "verdict_match": 2085,
+      "original_evidence": 0,
+      "audited_evidence": 0,
+      "original": 2085,
+      "audited": 2085,
+      "exact": 2085,
+      "available": 2658
+    },
+    "self_revision_4": {
+      "verdict_match": 2083,
+      "original_evidence": 0,
+      "audited_evidence": 0,
+      "original": 2083,
+      "audited": 2083,
+      "exact": 2083,
+      "available": 2658
+    },
+    "self_revision_5": {
+      "verdict_match": 2085,
+      "original_evidence": 0,
+      "audited_evidence": 0,
+      "original": 2085,
+      "audited": 2085,
+      "exact": 2085,
+      "available": 2658
+    },
+    "self_revision_6": {
+      "verdict_match": 2089,
+      "original_evidence": 0,
+      "audited_evidence": 0,
+      "original": 2089,
+      "audited": 2089,
+      "exact": 2089,
+      "available": 2658
+    }
+  },
+  "without_context_flags": {
+    "draft": {
+      "verdict_match": 6967,
+      "original_evidence": 5156,
+      "audited_evidence": 5162,
+      "original": 6804,
+      "audited": 6810,
+      "exact": 6349,
+      "available": 8074
+    },
+    "debate_1": {
+      "verdict_match": 7446,
+      "original_evidence": 5217,
+      "audited_evidence": 5219,
+      "original": 7341,
+      "audited": 7343,
+      "exact": 7092,
+      "available": 8074
+    },
+    "debate_2": {
+      "verdict_match": 7482,
+      "original_evidence": 5202,
+      "audited_evidence": 5204,
+      "original": 7372,
+      "audited": 7374,
+      "exact": 7170,
+      "available": 8074
+    },
+    "debate_3": {
+      "verdict_match": 7484,
+      "original_evidence": 5196,
+      "audited_evidence": 5197,
+      "original": 7376,
+      "audited": 7377,
+      "exact": 7188,
+      "available": 8074
+    },
+    "self_revision_1": {
+      "verdict_match": 7183,
+      "original_evidence": 5208,
+      "audited_evidence": 5212,
+      "original": 7054,
+      "audited": 7058,
+      "exact": 6849,
+      "available": 8074
+    },
+    "self_revision_2": {
+      "verdict_match": 7214,
+      "original_evidence": 5217,
+      "audited_evidence": 5222,
+      "original": 7089,
+      "audited": 7094,
+      "exact": 6888,
+      "available": 8074
+    },
+    "self_revision_3": {
+      "verdict_match": 7238,
+      "original_evidence": 5224,
+      "audited_evidence": 5229,
+      "original": 7116,
+      "audited": 7121,
+      "exact": 6920,
+      "available": 8074
+    },
+    "self_revision_4": {
+      "verdict_match": 7235,
+      "original_evidence": 5225,
+      "audited_evidence": 5229,
+      "original": 7114,
+      "audited": 7118,
+      "exact": 6924,
+      "available": 8074
+    },
+    "self_revision_5": {
+      "verdict_match": 7239,
+      "original_evidence": 5225,
+      "audited_evidence": 5230,
+      "original": 7118,
+      "audited": 7123,
+      "exact": 6933,
+      "available": 8074
+    },
+    "self_revision_6": {
+      "verdict_match": 7243,
+      "original_evidence": 5225,
+      "audited_evidence": 5229,
+      "original": 7122,
+      "audited": 7126,
+      "exact": 6938,
+      "available": 8074
+    }
+  },
+  "all_paired": {
+    "draft": {
+      "verdict_match": 7067,
+      "original_evidence": 5230,
+      "audited_evidence": 5236,
+      "original": 6904,
+      "audited": 6910,
+      "exact": 6442,
+      "available": 8191
+    },
+    "debate_1": {
+      "verdict_match": 7550,
+      "original_evidence": 5288,
+      "audited_evidence": 5290,
+      "original": 7443,
+      "audited": 7445,
+      "exact": 7192,
+      "available": 8191
+    },
+    "debate_2": {
+      "verdict_match": 7586,
+      "original_evidence": 5274,
+      "audited_evidence": 5276,
+      "original": 7475,
+      "audited": 7477,
+      "exact": 7269,
+      "available": 8191
+    },
+    "debate_3": {
+      "verdict_match": 7588,
+      "original_evidence": 5268,
+      "audited_evidence": 5269,
+      "original": 7479,
+      "audited": 7480,
+      "exact": 7288,
+      "available": 8191
+    },
+    "self_revision_1": {
+      "verdict_match": 7288,
+      "original_evidence": 5281,
+      "audited_evidence": 5285,
+      "original": 7158,
+      "audited": 7162,
+      "exact": 6950,
+      "available": 8191
+    },
+    "self_revision_2": {
+      "verdict_match": 7319,
+      "original_evidence": 5290,
+      "audited_evidence": 5295,
+      "original": 7193,
+      "audited": 7198,
+      "exact": 6989,
+      "available": 8191
+    },
+    "self_revision_3": {
+      "verdict_match": 7343,
+      "original_evidence": 5296,
+      "audited_evidence": 5301,
+      "original": 7219,
+      "audited": 7224,
+      "exact": 7021,
+      "available": 8191
+    },
+    "self_revision_4": {
+      "verdict_match": 7340,
+      "original_evidence": 5297,
+      "audited_evidence": 5301,
+      "original": 7217,
+      "audited": 7221,
+      "exact": 7025,
+      "available": 8191
+    },
+    "self_revision_5": {
+      "verdict_match": 7344,
+      "original_evidence": 5297,
+      "audited_evidence": 5302,
+      "original": 7221,
+      "audited": 7226,
+      "exact": 7034,
+      "available": 8191
+    },
+    "self_revision_6": {
+      "verdict_match": 7348,
+      "original_evidence": 5297,
+      "audited_evidence": 5301,
+      "original": 7225,
+      "audited": 7229,
+      "exact": 7039,
+      "available": 8191
+    }
+  },
+  "all_attempts": {
+    "draft": {
+      "verdict_match": 7086,
+      "original_evidence": 5249,
+      "audited_evidence": 5255,
+      "original": 6923,
+      "audited": 6929,
+      "exact": 6461,
+      "available": 8216
+    },
+    "debate_1": {
+      "verdict_match": 7569,
+      "original_evidence": 5306,
+      "audited_evidence": 5308,
+      "original": 7462,
+      "audited": 7464,
+      "exact": 7210,
+      "available": 8212
+    },
+    "debate_2": {
+      "verdict_match": 7595,
+      "original_evidence": 5282,
+      "audited_evidence": 5284,
+      "original": 7484,
+      "audited": 7486,
+      "exact": 7278,
+      "available": 8202
+    },
+    "debate_3": {
+      "verdict_match": 7591,
+      "original_evidence": 5269,
+      "audited_evidence": 5270,
+      "original": 7482,
+      "audited": 7483,
+      "exact": 7291,
+      "available": 8195
+    },
+    "self_revision_1": {
+      "verdict_match": 7305,
+      "original_evidence": 5299,
+      "audited_evidence": 5303,
+      "original": 7175,
+      "audited": 7179,
+      "exact": 6967,
+      "available": 8214
+    },
+    "self_revision_2": {
+      "verdict_match": 7336,
+      "original_evidence": 5308,
+      "audited_evidence": 5313,
+      "original": 7210,
+      "audited": 7215,
+      "exact": 7006,
+      "available": 8214
+    },
+    "self_revision_3": {
+      "verdict_match": 7360,
+      "original_evidence": 5314,
+      "audited_evidence": 5319,
+      "original": 7236,
+      "audited": 7241,
+      "exact": 7038,
+      "available": 8214
+    },
+    "self_revision_4": {
+      "verdict_match": 7357,
+      "original_evidence": 5315,
+      "audited_evidence": 5319,
+      "original": 7234,
+      "audited": 7238,
+      "exact": 7042,
+      "available": 8211
+    },
+    "self_revision_5": {
+      "verdict_match": 7361,
+      "original_evidence": 5315,
+      "audited_evidence": 5320,
+      "original": 7238,
+      "audited": 7243,
+      "exact": 7051,
+      "available": 8211
+    },
+    "self_revision_6": {
+      "verdict_match": 7365,
+      "original_evidence": 5315,
+      "audited_evidence": 5319,
+      "original": 7242,
+      "audited": 7246,
+      "exact": 7056,
+      "available": 8211
+    }
+  }
+}

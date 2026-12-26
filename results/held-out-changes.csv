@@ -1,0 +1,39 @@
+case_id,stage,primary,paired,answerable,context_flag,reference,prediction,citations,verdict_match,original_evidence,audited_evidence,original,audited,exact
+eu-tour-occ-arnat-056-3,draft,True,True,True,False,противречи на доказите,противречи на доказите,eu-tour-occ-arnat-032,True,False,True,False,True,True
+ms-02-014-2,draft,True,True,True,False,поткрепено,поткрепено,ms-02-057,True,False,True,False,True,True
+ms-02-014-2,debate_1,True,True,True,False,поткрепено,поткрепено,ms-02-057,True,False,True,False,True,True
+ms-02-014-2,debate_2,True,True,True,False,поткрепено,поткрепено,ms-02-057,True,False,True,False,True,True
+ms-02-014-2,self_revision_1,True,True,True,False,поткрепено,поткрепено,ms-02-057,True,False,True,False,True,True
+ms-02-014-2,self_revision_2,True,True,True,False,поткрепено,поткрепено,ms-02-057,True,False,True,False,True,True
+ms-02-014-2,self_revision_3,True,True,True,False,поткрепено,поткрепено,ms-02-057,True,False,True,False,True,True
+ms-02-014-2,self_revision_4,True,True,True,False,поткрепено,поткрепено,ms-02-057,True,False,True,False,True,True
+ms-02-014-2,self_revision_5,True,True,True,False,поткрепено,поткрепено,ms-02-057,True,False,True,False,True,True
+ms-02-014-2,self_revision_6,True,True,True,False,поткрепено,поткрепено,ms-02-057,True,False,True,False,True,True
+ms-23-002-1,draft,True,True,True,False,противречи на доказите,противречи на доказите,ms-23-034,True,False,True,False,True,True
+ms-02-050-1,draft,True,True,True,False,поткрепено,поткрепено,ms-02-054,True,False,True,False,True,True
+ms-02-050-1,self_revision_1,True,True,True,False,поткрепено,поткрепено,ms-02-054,True,False,True,False,True,True
+ms-02-050-1,self_revision_2,True,True,True,False,поткрепено,поткрепено,ms-02-054,True,False,True,False,True,True
+ms-02-050-1,self_revision_3,True,True,True,False,поткрепено,поткрепено,ms-02-054,True,False,True,False,True,True
+ms-02-050-1,self_revision_4,True,True,True,False,поткрепено,поткрепено,ms-02-054,True,False,True,False,True,True
+ms-02-050-1,self_revision_5,True,True,True,False,поткрепено,поткрепено,ms-02-054,True,False,True,False,True,True
+ms-02-050-1,self_revision_6,True,True,True,False,поткрепено,поткрепено,ms-02-054,True,False,True,False,True,True
+ms-10-017-2,self_revision_2,True,True,True,False,противречи на доказите,противречи на доказите,ms-10-021|ms-10-033,True,False,True,False,True,True
+ms-10-017-2,self_revision_3,True,True,True,False,противречи на доказите,противречи на доказите,ms-10-021|ms-10-033,True,False,True,False,True,True
+ms-10-017-2,self_revision_5,True,True,True,False,противречи на доказите,противречи на доказите,ms-10-021|ms-10-033,True,False,True,False,True,True
+ms-02-058-2,draft,True,True,True,False,противречи на доказите,противречи на доказите,ms-02-037,True,False,True,False,True,True
+ms-02-058-2,self_revision_1,True,True,True,False,противречи на доказите,противречи на доказите,ms-02-037,True,False,True,False,True,True
+ms-02-058-2,self_revision_2,True,True,True,False,противречи на доказите,противречи на доказите,ms-02-037,True,False,True,False,True,True
+ms-02-058-2,self_revision_3,True,True,True,False,противречи на доказите,противречи на доказите,ms-02-037,True,False,True,False,True,True
+ms-02-058-2,self_revision_4,True,True,True,False,противречи на доказите,противречи на доказите,ms-02-037,True,False,True,False,True,True
+ms-02-058-2,self_revision_5,True,True,True,False,противречи на доказите,противречи на доказите,ms-02-037,True,False,True,False,True,True
+ms-02-058-2,self_revision_6,True,True,True,False,противречи на доказите,противречи на доказите,ms-02-037,True,False,True,False,True,True
+ms-02-026-3,draft,True,True,True,False,поткрепено,поткрепено,ms-02-059,True,False,True,False,True,True
+ms-02-026-3,debate_1,True,True,True,False,поткрепено,поткрепено,ms-02-059,True,False,True,False,True,True
+ms-02-026-3,debate_2,True,True,True,False,поткрепено,поткрепено,ms-02-059,True,False,True,False,True,True
+ms-02-026-3,debate_3,True,True,True,False,поткрепено,поткрепено,ms-02-059,True,False,True,False,True,True
+ms-02-026-3,self_revision_1,True,True,True,False,поткрепено,поткрепено,ms-02-059,True,False,True,False,True,True
+ms-02-026-3,self_revision_2,True,True,True,False,поткрепено,поткрепено,ms-02-059,True,False,True,False,True,True
+ms-02-026-3,self_revision_3,True,True,True,False,поткрепено,поткрепено,ms-02-059,True,False,True,False,True,True
+ms-02-026-3,self_revision_4,True,True,True,False,поткрепено,поткрепено,ms-02-059,True,False,True,False,True,True
+ms-02-026-3,self_revision_5,True,True,True,False,поткрепено,поткрепено,ms-02-059,True,False,True,False,True,True
+ms-02-026-3,self_revision_6,True,True,True,False,поткрепено,поткрепено,ms-02-059,True,False,True,False,True,True

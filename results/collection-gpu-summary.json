@@ -1,0 +1,32 @@
+{
+  "setup_seconds": 208.7,
+  "retrieval": {
+    "5": {"eligible": 300, "found": 259},
+    "10": {"eligible": 300, "found": 285},
+    "20": {"eligible": 300, "found": 293}
+  },
+  "verification": {
+    "10": {
+      "attempted": 12,
+      "scored": 12,
+      "errors": {},
+      "max_prompt_tokens_observed": 3656,
+      "shortlist_size_range": [10, 10],
+      "verdict_matches": {"draft": 9, "debate_3": 10, "self_revision_6": 9}
+    },
+    "20": {
+      "attempted": 12,
+      "scored": 12,
+      "errors": {},
+      "max_prompt_tokens_observed": 5135,
+      "shortlist_size_range": [20, 20],
+      "verdict_matches": {"draft": 9, "debate_3": 11, "self_revision_6": 9}
+    }
+  },
+  "chunk_diagnostic": {
+    "ms-02-068-2": {"calls": 91, "wall_seconds": 374.014, "qwen_at_20": true, "bm25_at_20": false, "error": null},
+    "ms-14-018-2": {"calls": 89, "wall_seconds": 347.44, "qwen_at_20": true, "bm25_at_20": true, "error": null},
+    "eu-edat-lfse-20-034-2": {"calls": 86, "wall_seconds": 324.739, "qwen_at_20": true, "bm25_at_20": true, "error": null},
+    "eu-prc-hicp-aind-043-2": {"calls": 90, "wall_seconds": 359.411, "qwen_at_20": true, "bm25_at_20": true, "error": null}
+  }
+}

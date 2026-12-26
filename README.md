@@ -1,13 +1,18 @@
 # Macedonian claim verification
 
+**Debate verified 91.32% of 8,148 paired claims under the original rule and 91.34% after the citation audit.** Self-revision scored 88.23% and 88.28% respectively. Debate gained most of its advantage on claims with insufficient evidence. [Report and comparisons](results/research-update.md#held-out-results)
+
+[Original results](results/held-out-original.json) · [Original and audited scores by round](results/held-out-rescoring.json) · [38 changed answers](results/held-out-changes.csv) · [Reproduce the scores from saved outputs](results/research-update.md#reproduce-the-comparison)
+
 Does feedback from a skeptic improve evidence selection or verdict accuracy when verifying claims in Macedonian? This project compares three investigator–skeptic rounds against six investigator-only revisions using the same Ollama model and starting answer. [Research question, preliminary results and related work](results/research-update.md)
 
 - [Model and prompts](claim_verification.py) define the shared first answer and the two revision paths.
-- [Benchmark runner](run-benchmark.py) gives the model the title and full passage of every evidence record in the input batch. It scores the selected evidence ID and verdict independently at each stage.
+- [Held-out benchmark](run-collection.py) searches the full collection with BM25 and supplies the same shortlist to both paths. The [cluster runbook](data/evaluation-split/cluster-collection.md) covers development and both final jobs.
+- [Pilot runner](run-benchmark.py) gives the model the title and full passage of every evidence record in the input batch.
 - [Datasets](data/README.md) include the 30-case reviewed pilot, 18 published claims, and 9,690 claims generated from MAKSTAT and Eurostat tables. [Dataset reproduction](dataset-reproduction/README.md) describes how to rebuild the files from frozen sources.
 - [Results](results/research-update.md) link to the model outputs and timings available for review.
 
-## Run the benchmark
+## Run the pilot
 
 With Ollama running, use these commands from the repository root.
 

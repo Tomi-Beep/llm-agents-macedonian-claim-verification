@@ -1,0 +1,483 @@
+{
+  "attempted": 8220,
+  "pending_in_saved_batches": 0,
+  "groups": {
+    "verified-insufficient-in-shortlist": {
+      "attempted": 43,
+      "scored": 43,
+      "errors": {},
+      "workers": {
+        "16": 43
+      },
+      "paths": {
+        "draft": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0
+        },
+        "debate": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0
+        },
+        "self_revision": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0
+        }
+      },
+      "stages": {
+        "draft": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0,
+          "reference_verdict_matches": 31
+        },
+        "debate_1": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0,
+          "reference_verdict_matches": 36
+        },
+        "debate_2": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0,
+          "reference_verdict_matches": 38
+        },
+        "debate_3": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0,
+          "reference_verdict_matches": 38
+        },
+        "self_revision_1": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0,
+          "reference_verdict_matches": 36
+        },
+        "self_revision_2": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0,
+          "reference_verdict_matches": 36
+        },
+        "self_revision_3": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0,
+          "reference_verdict_matches": 36
+        },
+        "self_revision_4": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0,
+          "reference_verdict_matches": 36
+        },
+        "self_revision_5": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0,
+          "reference_verdict_matches": 36
+        },
+        "self_revision_6": {
+          "scored": 43,
+          "failed": 0,
+          "unscored": 0,
+          "reference_verdict_matches": 36
+        }
+      },
+      "paired_final": {
+        "scored": 43,
+        "evidence_eligible": 0,
+        "stages": {
+          "draft": {
+            "reference_verdict_matches": 31
+          },
+          "debate_3": {
+            "reference_verdict_matches": 38
+          },
+          "self_revision_6": {
+            "reference_verdict_matches": 36
+          }
+        }
+      }
+    },
+    "verified-insufficient-reported-observations": {
+      "attempted": 2663,
+      "scored": 2658,
+      "errors": {
+        "verification": 5
+      },
+      "workers": {
+        "16": 2663
+      },
+      "paths": {
+        "draft": {
+          "scored": 2663,
+          "failed": 0,
+          "unscored": 0
+        },
+        "debate": {
+          "scored": 2660,
+          "failed": 3,
+          "unscored": 0
+        },
+        "self_revision": {
+          "scored": 2660,
+          "failed": 3,
+          "unscored": 0
+        }
+      },
+      "stages": {
+        "draft": {
+          "scored": 2663,
+          "failed": 0,
+          "unscored": 0,
+          "reference_verdict_matches": 1862
+        },
+        "debate_1": {
+          "scored": 2660,
+          "failed": 3,
+          "unscored": 0,
+          "reference_verdict_matches": 2309
+        },
+        "debate_2": {
+          "scored": 2660,
+          "failed": 0,
+          "unscored": 3,
+          "reference_verdict_matches": 2353
+        },
+        "debate_3": {
+          "scored": 2660,
+          "failed": 0,
+          "unscored": 3,
+          "reference_verdict_matches": 2356
+        },
+        "self_revision_1": {
+          "scored": 2662,
+          "failed": 1,
+          "unscored": 0,
+          "reference_verdict_matches": 2039
+        },
+        "self_revision_2": {
+          "scored": 2662,
+          "failed": 0,
+          "unscored": 1,
+          "reference_verdict_matches": 2069
+        },
+        "self_revision_3": {
+          "scored": 2662,
+          "failed": 0,
+          "unscored": 1,
+          "reference_verdict_matches": 2086
+        },
+        "self_revision_4": {
+          "scored": 2660,
+          "failed": 2,
+          "unscored": 1,
+          "reference_verdict_matches": 2083
+        },
+        "self_revision_5": {
+          "scored": 2660,
+          "failed": 0,
+          "unscored": 3,
+          "reference_verdict_matches": 2085
+        },
+        "self_revision_6": {
+          "scored": 2660,
+          "failed": 0,
+          "unscored": 3,
+          "reference_verdict_matches": 2089
+        }
+      },
+      "paired_final": {
+        "scored": 2658,
+        "evidence_eligible": 0,
+        "stages": {
+          "draft": {
+            "reference_verdict_matches": 1860
+          },
+          "debate_3": {
+            "reference_verdict_matches": 2354
+          },
+          "self_revision_6": {
+            "reference_verdict_matches": 2089
+          }
+        }
+      }
+    },
+    "verified-with-sufficient-evidence": {
+      "attempted": 5514,
+      "scored": 5490,
+      "errors": {
+        "verification": 24
+      },
+      "workers": {
+        "16": 5514
+      },
+      "paths": {
+        "draft": {
+          "scored": 5510,
+          "failed": 4,
+          "unscored": 0
+        },
+        "debate": {
+          "scored": 5492,
+          "failed": 18,
+          "unscored": 4
+        },
+        "self_revision": {
+          "scored": 5508,
+          "failed": 2,
+          "unscored": 4
+        }
+      },
+      "evidence_retrieval": {
+        "eligible": 5514,
+        "sufficient_shortlist": 5464,
+        "missed_shortlist": 50,
+        "reference_evidence_added_cases": 50,
+        "verification_shortlist_sufficient": 5514
+      },
+      "stages": {
+        "draft": {
+          "scored": 5510,
+          "failed": 4,
+          "unscored": 0,
+          "reference_verdict_matches": 5193,
+          "evidence_matches": 5249,
+          "evidence_matches_when_shortlisted": 5249,
+          "joint_matches": 5030
+        },
+        "debate_1": {
+          "scored": 5509,
+          "failed": 1,
+          "unscored": 4,
+          "reference_verdict_matches": 5224,
+          "evidence_matches": 5306,
+          "evidence_matches_when_shortlisted": 5306,
+          "joint_matches": 5117
+        },
+        "debate_2": {
+          "scored": 5499,
+          "failed": 10,
+          "unscored": 5,
+          "reference_verdict_matches": 5204,
+          "evidence_matches": 5282,
+          "evidence_matches_when_shortlisted": 5282,
+          "joint_matches": 5093
+        },
+        "debate_3": {
+          "scored": 5492,
+          "failed": 7,
+          "unscored": 15,
+          "reference_verdict_matches": 5197,
+          "evidence_matches": 5269,
+          "evidence_matches_when_shortlisted": 5269,
+          "joint_matches": 5088
+        },
+        "self_revision_1": {
+          "scored": 5509,
+          "failed": 1,
+          "unscored": 4,
+          "reference_verdict_matches": 5230,
+          "evidence_matches": 5299,
+          "evidence_matches_when_shortlisted": 5299,
+          "joint_matches": 5100
+        },
+        "self_revision_2": {
+          "scored": 5509,
+          "failed": 0,
+          "unscored": 5,
+          "reference_verdict_matches": 5231,
+          "evidence_matches": 5308,
+          "evidence_matches_when_shortlisted": 5308,
+          "joint_matches": 5105
+        },
+        "self_revision_3": {
+          "scored": 5509,
+          "failed": 0,
+          "unscored": 5,
+          "reference_verdict_matches": 5238,
+          "evidence_matches": 5314,
+          "evidence_matches_when_shortlisted": 5314,
+          "joint_matches": 5114
+        },
+        "self_revision_4": {
+          "scored": 5508,
+          "failed": 1,
+          "unscored": 5,
+          "reference_verdict_matches": 5238,
+          "evidence_matches": 5315,
+          "evidence_matches_when_shortlisted": 5315,
+          "joint_matches": 5115
+        },
+        "self_revision_5": {
+          "scored": 5508,
+          "failed": 0,
+          "unscored": 6,
+          "reference_verdict_matches": 5240,
+          "evidence_matches": 5315,
+          "evidence_matches_when_shortlisted": 5315,
+          "joint_matches": 5117
+        },
+        "self_revision_6": {
+          "scored": 5508,
+          "failed": 0,
+          "unscored": 6,
+          "reference_verdict_matches": 5240,
+          "evidence_matches": 5315,
+          "evidence_matches_when_shortlisted": 5315,
+          "joint_matches": 5117
+        }
+      },
+      "paired_final": {
+        "scored": 5490,
+        "evidence_eligible": 5490,
+        "stages": {
+          "draft": {
+            "reference_verdict_matches": 5176,
+            "evidence_matches": 5230,
+            "joint_matches": 5013
+          },
+          "debate_3": {
+            "reference_verdict_matches": 5196,
+            "evidence_matches": 5268,
+            "joint_matches": 5087,
+            "joint_corrections_from_draft": 154,
+            "joint_regressions_from_draft": 80
+          },
+          "self_revision_6": {
+            "reference_verdict_matches": 5223,
+            "evidence_matches": 5297,
+            "joint_matches": 5100,
+            "joint_corrections_from_draft": 114,
+            "joint_regressions_from_draft": 27
+          }
+        }
+      }
+    }
+  },
+  "overall": {
+    "attempted": 8220,
+    "known_development_overlap": 6,
+    "stages": {
+      "draft": {
+        "scored": 8216,
+        "reference_verdict_matches": 7086,
+        "verification_matches": 6923
+      },
+      "debate_1": {
+        "scored": 8212,
+        "reference_verdict_matches": 7569,
+        "verification_matches": 7462
+      },
+      "debate_2": {
+        "scored": 8202,
+        "reference_verdict_matches": 7595,
+        "verification_matches": 7484
+      },
+      "debate_3": {
+        "scored": 8195,
+        "reference_verdict_matches": 7591,
+        "verification_matches": 7482
+      },
+      "self_revision_1": {
+        "scored": 8214,
+        "reference_verdict_matches": 7305,
+        "verification_matches": 7175
+      },
+      "self_revision_2": {
+        "scored": 8214,
+        "reference_verdict_matches": 7336,
+        "verification_matches": 7210
+      },
+      "self_revision_3": {
+        "scored": 8214,
+        "reference_verdict_matches": 7360,
+        "verification_matches": 7236
+      },
+      "self_revision_4": {
+        "scored": 8211,
+        "reference_verdict_matches": 7357,
+        "verification_matches": 7234
+      },
+      "self_revision_5": {
+        "scored": 8211,
+        "reference_verdict_matches": 7361,
+        "verification_matches": 7238
+      },
+      "self_revision_6": {
+        "scored": 8211,
+        "reference_verdict_matches": 7365,
+        "verification_matches": 7242
+      }
+    },
+    "full_collection_ambiguous": 43,
+    "paired_final": {
+      "scored": 8191,
+      "stages": {
+        "draft": {
+          "reference_verdict_matches": 7067,
+          "verification_matches": 6904
+        },
+        "debate_3": {
+          "reference_verdict_matches": 7588,
+          "verification_matches": 7479,
+          "corrections_from_draft": 665,
+          "regressions_from_draft": 90
+        },
+        "self_revision_6": {
+          "reference_verdict_matches": 7348,
+          "verification_matches": 7225,
+          "corrections_from_draft": 372,
+          "regressions_from_draft": 51
+        }
+      }
+    },
+    "paired_without_known_development_overlap": {
+      "scored": 8185,
+      "stages": {
+        "draft": {
+          "reference_verdict_matches": 7062,
+          "verification_matches": 6899
+        },
+        "debate_3": {
+          "reference_verdict_matches": 7582,
+          "verification_matches": 7473,
+          "corrections_from_draft": 664,
+          "regressions_from_draft": 90
+        },
+        "self_revision_6": {
+          "reference_verdict_matches": 7342,
+          "verification_matches": 7219,
+          "corrections_from_draft": 371,
+          "regressions_from_draft": 51
+        }
+      }
+    },
+    "paired_without_full_collection_ambiguity": {
+      "scored": 8148,
+      "stages": {
+        "draft": {
+          "reference_verdict_matches": 7036,
+          "verification_matches": 6873
+        },
+        "debate_3": {
+          "reference_verdict_matches": 7550,
+          "verification_matches": 7441,
+          "corrections_from_draft": 658,
+          "regressions_from_draft": 90
+        },
+        "self_revision_6": {
+          "reference_verdict_matches": 7312,
+          "verification_matches": 7189,
+          "corrections_from_draft": 367,
+          "regressions_from_draft": 51
+        }
+      }
+    }
+  }
+}
