@@ -1,6 +1,6 @@
 # Development and held-out splits
 
-The benchmark has **1,500 development claims** and **8,220 held-out claims**. The 30 reviewed pilot claims count toward the development totals. The 18 published Macedonian claims are outside this benchmark pending review.
+The benchmark has **1,500 development claims** and **8,220 held-out claims**. The 30 reviewed pilot claims count toward the development totals.
 
 | Split | MAKSTAT | Eurostat | Reviewed pilot | Total |
 | --- | ---: | ---: | ---: | ---: |
