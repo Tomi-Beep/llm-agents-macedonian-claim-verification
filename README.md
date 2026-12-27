@@ -1,4 +1,4 @@
-# Does Skeptic Feedback Improve Macedonian Claim Verification?
+# Does Skeptic Feedback Improve Macedonian Statistical Claim Verification?
 
 [Study and results](results/research-update.md) · [Benchmark data](data/README.md) · [Reproduce the scores](#reproduce-the-scores) · [Cite the benchmark](#citation)
 
@@ -18,33 +18,33 @@ The expected verdict is **insufficient evidence**. The passage covers the right 
 
 ## What we compare
 
-BM25 initially ranks the passages for each claim. Both workflows start from the same draft and receive the same evidence shortlist throughout. Both use Qwen3-4B-Instruct-2507 and six planned calls after the draft.
+BM25 initially ranks the passages for each claim. Both workflows start from the same first answer and receive the same passages throughout. Both use Qwen3-4B-Instruct-2507 and six planned calls after the first answer.
 
 ```mermaid
 flowchart LR
-    E["Claim and evidence shortlist"] --> D["Shared investigator draft"]
+    E["Claim and retrieved passages"] --> D["Investigator’s first answer"]
     D --> B["Debate"]
     D --> S["Self-revision"]
     B -->|Three reviews and three revisions| V["Final answers"]
     S -->|Six investigator revisions| V
 ```
 
-For an answerable claim, **verification accuracy** requires the correct verdict and citations covering a sufficient evidence set. For an insufficient-evidence claim, it requires the correct abstention. The [held-out protocol](data/evaluation-split/cluster-collection.md#final-held-out-test) explains how we prepared the shortlists, including the cases where we supplied missing reference evidence.
+A **fully correct** answer gives the correct verdict and cites a sufficient set of passages when the evidence can settle the claim. When the evidence cannot settle the claim, the correct verdict is insufficient evidence. The [held-out protocol](data/evaluation-split/cluster-collection.md#final-held-out-test) explains how we prepared the passages given to the model, including the cases where we supplied missing reference evidence.
 
 ## Results
 
 The held-out run attempted **8,220 claims**. The main comparison uses **8,148 paired claims** after excluding incomplete cases and cases with ambiguous reference evidence.
 
-| Measure | Shared draft | Debate | Self-revision |
+| Measure | First answer | Debate | Self-revision |
 | --- | ---: | ---: | ---: |
-| Verification accuracy, original scoring | 84.35% | **91.32%** | 88.23% |
-| Verification accuracy, audited scoring | 84.43% | **91.34%** | 88.28% |
-| Abstention recall on insufficient-evidence claims | 69.98% | **88.56%** | 78.59% |
-| False-abstention rate on answerable claims | 1.11% | 2.15% | **1.07%** |
+| Fully correct, original answer key | 84.35% | **91.32%** | 88.23% |
+| Fully correct, corrected answer key | 84.43% | **91.34%** | 88.28% |
+| Recall on insufficient-evidence claims | 69.98% | **88.56%** | 78.59% |
+| False-insufficiency rate | 1.11% | 2.15% | **1.07%** |
 
-Under the audited rule, debate verified **249 more claims** than self-revision. It correctly abstained on **265 more** insufficient-evidence claims and verified **16 fewer** answerable claims. Debate’s advantage plateaued early, with one round scoring **90.93%** under the audited rule.
+With the corrected answer key, debate produced **249 more fully correct answers** than self-revision. It correctly identified **265 more** insufficient-evidence claims and was fully correct on **16 fewer** claims the evidence could settle. One debate round reached **90.93%**.
 
-The benchmark also has shortcuts. A numeric rule using the first retrieved passage scored **98.77%** on Eurostat, compared with **92.44%** for debate. The same rule scored **81.67%** on MAKSTAT, compared with **90.46%** for debate. The study measures verification against supplied evidence for constructed statistical claims. Performance on naturally occurring Macedonian claims remains an open question.
+The benchmark also has shortcuts. A numeric rule using the first retrieved passage scored **98.77%** on Eurostat, compared with **92.44%** for debate. The same rule scored **81.67%** on MAKSTAT, compared with **90.46%** for debate. The model saw the passage IDs, and the odd or even suffix reveals the verdict for many Eurostat claims when combined with the claim template and requested year. The study measures how often answers are fully correct against the supplied passages for constructed statistical claims. Performance on naturally occurring Macedonian claims remains an open question.
 
 [Detailed results](results/research-update.md#held-out-results) · [Original scores](results/held-out-original.json) · [Audited scores and intermediate rounds](results/held-out-rescoring.json)
 
@@ -105,3 +105,7 @@ If you use the benchmark or code, cite this research artifact.
 ```
 
 Retain the original MAKSTAT and Eurostat source attribution when reusing the data. The source links and reuse information are in the [dataset guide](data/README.md).
+
+## License
+
+The project code and documentation are available under the [MIT License](LICENSE). Third-party statistics and other source material remain subject to their own terms. See the [dataset guide](data/README.md) for attribution and reuse information.
