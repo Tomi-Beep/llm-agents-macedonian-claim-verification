@@ -40,7 +40,8 @@ def chunk_rank(claim, trace):
             + "".join(texts[key] for key in candidates)
         )
         fields = {"evidence_ids": {"type": "array", "items": {"type": "string", "enum": candidates}, "maxItems": limit}}
-        return ask_model(prompt, fields, "search", tokenizer=tokenizer, trace=trace)["evidence_ids"]
+        return ask_model(prompt, fields, "search", model_name=args.model,
+                         tokenizer=tokenizer, trace=trace)["evidence_ids"]
 
     def chunks(candidates):
         batch = []
@@ -71,6 +72,7 @@ parser.add_argument("--search-only", action="store_true")
 parser.add_argument("--k", type=int, choices=shortlist_sizes, default=20)
 parser.add_argument("--tokenizer", type=Path)
 parser.add_argument("--workers", type=int, default=1, choices=(1, 4, 8, 16, 32))
+parser.add_argument("--model", default=model, help="Ollama model tag (default: %(default)s).")
 args = parser.parse_args()
 
 with ZipFile(args.input) as archive:
@@ -98,7 +100,7 @@ if args.tokenizer:
 if tokenizer is None and (not args.search_only or args.method == "qwen-chunks"):
     parser.error("provide --tokenizer for model calls")
 
-configuration = {"phase": args.phase, "method": args.method, "model": model, "k": args.k,
+configuration = {"phase": args.phase, "method": args.method, "model": args.model, "k": args.k,
                  "search_only": args.search_only, "case_ids": [row["case"]["id"] for row in all_cases],
                  "input_sha256": hashlib.sha256(args.input.read_bytes()).hexdigest(),
                  "code_sha256": hashlib.sha256(Path(__file__).read_bytes() + Path(__file__).with_name("claim_verification.py").read_bytes()
@@ -170,7 +172,8 @@ def verify_case(item):
                 if not shortlist:
                     raise ModelResponseError("search returned no evidence candidates")
                 row["answers"] = verify_claim(case["claim"], "".join(texts[key] for key in shortlist),
-                                              shortlist_ids=shortlist, tokenizer=tokenizer, trace=row["verification_trace"],
+                                              model_name=args.model, shortlist_ids=shortlist, tokenizer=tokenizer,
+                                              trace=row["verification_trace"],
                                               stage_errors=row["stage_errors"])
             except ModelResponseError as error:
                 row["verification_error"] = str(error)

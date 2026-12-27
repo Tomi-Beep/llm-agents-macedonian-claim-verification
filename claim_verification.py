@@ -36,7 +36,7 @@ answer_instructions = """
 """
 
 
-def ask_model(prompt, fields, stage, *, tokenizer=None, trace=None):
+def ask_model(prompt, fields, stage, *, model_name=model, tokenizer=None, trace=None):
     schema = {
         "type": "object",
         "properties": fields,
@@ -51,7 +51,7 @@ def ask_model(prompt, fields, stage, *, tokenizer=None, trace=None):
             if input_tokens + 128 + token_limit > context_tokens:
                 raise ModelResponseError(f"{stage}: context budget exceeded ({input_tokens} prompt tokens)")
         response = chat(
-            model=model,
+            model=model_name,
             messages=[{"role": "user", "content": prompt}],
             format=schema,
             options={"temperature": 0, "num_predict": token_limit, "num_ctx": context_tokens},
@@ -92,7 +92,8 @@ def ask_model(prompt, fields, stage, *, tokenizer=None, trace=None):
     raise ModelResponseError(failure)
 
 
-def verify_claim(claim, catalogue, *, shortlist_ids=None, tokenizer=None, trace=None, stage_errors=None):
+def verify_claim(claim, catalogue, *, model_name=model, shortlist_ids=None,
+                 tokenizer=None, trace=None, stage_errors=None):
     fields = answer_fields
     instructions = answer_instructions
     if shortlist_ids is not None:
@@ -111,9 +112,8 @@ verdict и explanation. Пресуди: поткрепено, противреч
 
     def ask(prompt, response_fields, stage):
         try:
-            if tokenizer is None and trace is None:
-                return ask_model(prompt, response_fields, stage)
-            return ask_model(prompt, response_fields, stage, tokenizer=tokenizer, trace=trace)
+            return ask_model(prompt, response_fields, stage, model_name=model_name,
+                             tokenizer=tokenizer, trace=trace)
         except ModelResponseError as error:
             if stage_errors is None:
                 raise

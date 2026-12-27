@@ -9,6 +9,7 @@ parser.add_argument("--dataset", type=Path, default=Path("data/pilot-v1.json"))
 parser.add_argument("--output", type=Path, default=Path("results/pilot-results.json"))
 parser.add_argument("--limit", type=int)
 parser.add_argument("--case-id", action="append", help="Run a specific case. Repeat to run several.")
+parser.add_argument("--model", default=model, help="Ollama model tag (default: %(default)s).")
 args = parser.parse_args()
 
 # Run this script from the project folder.
@@ -52,7 +53,7 @@ for case in cases:
 
     # The reference verdict and evidence IDs are used only for scoring.
     try:
-        result = verify_claim(case["claim"], catalogue)
+        result = verify_claim(case["claim"], catalogue, model_name=args.model)
     except ModelResponseError as error:
         result = {"failure": str(error)}
         failures += 1
@@ -68,7 +69,7 @@ for case in cases:
                 verdict_counts[stage] += 1
 
     result["case"] = case
-    result["model"] = model
+    result["model"] = args.model
     results.append(result)
 
     # Write a temporary file so interruption leaves the previous results readable.
