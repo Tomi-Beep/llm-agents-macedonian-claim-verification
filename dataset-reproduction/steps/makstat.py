@@ -53,7 +53,7 @@ units = {
 }
 # Only retain tables that can be described and audited consistently.
 tables={}
-for file in sorted(root.glob('*.px.json')):
+for file in sorted(root.glob('*.px.json'), key=lambda p: p.name.lower()):
     snapshot = json.loads(file.read_text(encoding='utf-8'))
     path = snapshot['path']
     topic = path.split('/')[0]
