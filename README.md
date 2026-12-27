@@ -57,7 +57,7 @@ The benchmark also has shortcuts. A numeric rule using the first retrieved passa
 | [Held-out test](data/evaluation-split/held-out.zip) | 4,608 | 3,612 | 0 | 8,220 |
 | **Total** | **5,430** | **4,260** | **30** | **9,720** |
 
-Every statistical claim is in Macedonian. The underlying figures come from **23 MAKSTAT tables** and **19 Eurostat tables**. The [dataset guide](data/README.md) explains the record format, the individual data sources, and the separate 18-claim collection of published Macedonian statements that sits outside these splits.
+Every statistical claim is in Macedonian. The underlying figures come from **23 MAKSTAT tables** and **19 Eurostat tables**. The [dataset guide](data/README.md) explains the record format and links to the individual data sources.
 
 | Artifact | What it contains |
 | --- | --- |

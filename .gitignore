@@ -7,3 +7,5 @@ __pycache__/
 /archive/
 /slurm-*.log
 /ollama-*.log
+/data/public-claims/
+/dataset-reproduction/steps/published.py
