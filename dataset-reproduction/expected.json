@@ -308,14 +308,5 @@
   },
   "data/pilot-v1.json": {
     "sha256": "09b5f26d7530025ee3a1b04a897599149812387c86dc7315080c51e884c59f23"
-  },
-  "data/public-claims/batch-01.json": {
-    "sha256": "ed6b18617de8e664d89542317a160ac7b118b78fcf95c462d984e27152bfb08f"
-  },
-  "data/public-claims/batch-02.json": {
-    "sha256": "1e338c47b5376ba597bdac015365034ec9e73da38d778d5bc7b5e3b0ba356802"
-  },
-  "data/public-claims/public-claims-v1.json": {
-    "sha256": "b50d72b0e45f310f3d2868be40e4c614cfff890bff4d39882d5cd1da920de4e3"
   }
 }

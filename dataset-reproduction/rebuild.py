@@ -61,7 +61,6 @@ with TemporaryDirectory(prefix='claim-datasets-') as temporary:
         ('makstat.py', [inputs / 'makstat']),
         ('makstat_wording.py', []),
         ('eurostat.py', [inputs / 'eurostat']),
-        ('published.py', []),
     ]
     for name, input_args in steps:
         print(f'Running {name}', flush=True)
