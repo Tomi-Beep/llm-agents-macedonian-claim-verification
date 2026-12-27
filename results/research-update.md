@@ -6,7 +6,7 @@ When an LLM verifies a Macedonian claim against a fixed catalogue of evidence, d
 
 The investigator cites evidence and returns one of three verdicts, supported, contradicted or insufficient evidence. Both paths start from the same draft. Debate runs three rounds of skeptic feedback followed by an investigator revision. Self-revision runs six investigator turns from the draft. Every investigator turn can change the evidence choice and verdict. Both paths see the same evidence and have six planned calls after the draft. Token use can differ.
 
-The benchmark includes 30 reviewed pilot claims and 9,690 Macedonian-language claims generated from published MAKSTAT and Eurostat figures. All 30 pilot claims are part of development. The additional set of 18 published Macedonian claims is outside the benchmark pending review. [Dataset construction and reproduction](../dataset-reproduction/README.md)
+The benchmark includes 30 reviewed pilot claims and 9,690 Macedonian-language claims generated from published MAKSTAT and Eurostat figures. All 30 pilot claims are part of development. [Dataset construction and reproduction](../dataset-reproduction/README.md)
 
 ## Held-out results
 
