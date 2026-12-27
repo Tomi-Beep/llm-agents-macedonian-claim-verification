@@ -26,3 +26,11 @@ Each passage gives three visible observations for one statistical series. Suppor
 ## Use with the existing benchmark
 
 Run `python run-benchmark.py --dataset path/to/batch.json --output results/batch-results.json` from the project folder. The benchmark reads the entire input’s evidence catalogue for each case, so use the batch archives for the full MAKSTAT and Eurostat runs. Each archive has its dataset JSON at `data/pilot-v1.json` inside each batch folder. Choose a separate output filename for every batch.
+
+## Runner input formats
+
+The pilot runner reads one UTF-8 JSON file. Its `evidence` array contains passages with unique string `id`, `title` and `text` fields. Its `cases` array contains claims with unique string `id`, `claim` and `verdict` fields and an `evidence_ids` array of passage IDs. Use the released `pilot-v1.json` as an example. `source_id` and the `sources` array document provenance.
+
+The collection runner reads a ZIP archive. It expects `evidence.json` at the root, `<phase>/batches.json` listing batch names, and `<phase>/<batch>.json` for each listed batch. Each batch is an array of objects with a `case` in the same format as the pilot and a `reference` object. The `reference` contains the `verdict` and `evidence_sets`, where each inner array is one accepted set of passage IDs and an empty outer array means insufficient evidence. A row can also provide `verification_shortlist`, an ordered array of passage IDs to pass to the model.
+
+Both runners accept `--model TAG`, where `TAG` is an installed Ollama model. Supply the matching `--tokenizer` JSON file for model calls made by the collection runner and use a separate `--output` for a different model. The prompts and three verdict strings are Macedonian. The reported scores use the default Qwen3-4B-Instruct-2507 model.
